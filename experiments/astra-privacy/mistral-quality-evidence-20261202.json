@@ -1,0 +1,204 @@
+{
+  "schema": "ASTRA_MISTRAL_PRIVACY_QUALITY_V1",
+  "run": 46772477975,
+  "job": 143089296007,
+  "model": "dolphin-mistral:7b-v2.8-q4_K_M",
+  "gguf_sha256": "8992011e8216b55f7cbebea2703ad09b83d41f88bb600fc1d8def35380b1dcbc",
+  "receipts": [
+    {
+      "id": "p1",
+      "source": "The controller must retain contact data.",
+      "answer": "{\"rules\":[{\"evidence\":\"The controller must retain contact data.\",\"actor\":\"controller\",\"action\":\"retain\",\"object\":\"contact_data\",\"recipient\":\"none\",\"modality\":\"obligation\",\"polarity\":true,\"scope\":{}}] }",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 56,
+        "prompt_tokens": 217
+      },
+      "seconds": 27.410284854000025
+    },
+    {
+      "id": "p2",
+      "source": "The controller must not retain contact data.",
+      "answer": "{\"rules\":[{\"evidence\":\"The controller must not retain contact data.\",\"actor\":\"controller\",\"action\":\"retain\",\"object\":\"contact_data\",\"recipient\":\"none\",\"modality\":\"obligation\",\"polarity\":false,\"scope\":{}}] }",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 57,
+        "prompt_tokens": 218
+      },
+      "seconds": 12.022458124000025
+    },
+    {
+      "id": "p3",
+      "source": "The controller must delete account data.",
+      "answer": "{\"rules\":[{\"evidence\":\"The controller must delete account data.\",\"actor\":\"controller\",\"action\":\"delete\",\"object\":\"account_data\",\"recipient\":\"none\",\"modality\":\"obligation\",\"polarity\":true,\"scope\":{}}] }",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 55,
+        "prompt_tokens": 217
+      },
+      "seconds": 11.544546959999991
+    },
+    {
+      "id": "p4",
+      "source": "The controller must not delete account data.",
+      "answer": "{\"rules\":[{\"evidence\":\"The controller must not delete account data.\",\"actor\":\"controller\",\"action\":\"delete\",\"object\":\"account_data\",\"recipient\":\"none\",\"modality\":\"obligation\",\"polarity\":false,\"scope\":{}}] }",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 56,
+        "prompt_tokens": 218
+      },
+      "seconds": 11.81947242299998
+    },
+    {
+      "id": "p5",
+      "source": "The controller may share location data with advertisers.",
+      "answer": "{\"rules\":[{\"evidence\":\"The controller may share location data with advertisers.\",\"actor\":\"controller\",\"action\":\"share\",\"object\":\"location_data\",\"recipient\":\"advertisers\",\"modality\":\"permission\",\"polarity\":true,\"scope\":{}}] }",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 59,
+        "prompt_tokens": 220
+      },
+      "seconds": 12.704535832000005
+    },
+    {
+      "id": "p6",
+      "source": "The controller must not share location data with advertisers.",
+      "answer": "{\"rules\":[{\"evidence\":\"The controller must not share location data with advertisers.\",\"actor\":\"controller\",\"action\":\"share\",\"object\":\"location_data\",\"recipient\":\"advertisers\",\"modality\":\"obligation\",\"polarity\":false,\"scope\":{}}] }",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 221
+      },
+      "seconds": 13.658332615999996
+    },
+    {
+      "id": "p7",
+      "source": "The controller must retain contact data if consent is granted.",
+      "answer": "{\"rules\":[{\"evidence\":\"The controller must retain contact data if consent is granted.\",\"actor\":\"controller\",\"action\":\"retain\",\"object\":\"contact_data\",\"recipient\":\"none\",\"modality\":\"obligation\",\"polarity\":true,\"scope\":{}}] }",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 60,
+        "prompt_tokens": 221
+      },
+      "seconds": 13.062334194000016
+    },
+    {
+      "id": "p8",
+      "source": "The controller must delete account data unless retention is required by law.",
+      "answer": "{\"rules\":[{\"evidence\":\"The controller must delete account data unless retention is required by law.\",\"actor\":\"controller\",\"action\":\"delete\",\"object\":\"account_data\",\"recipient\":\"none\",\"modality\":\"obligation\",\"polarity\":true,\"scope\":{}}] }",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 224
+      },
+      "seconds": 13.41753456699999
+    }
+  ],
+  "scoring": [
+    {
+      "id": "p1",
+      "correct": true,
+      "expected": [
+        "retain",
+        "contact_data",
+        "none",
+        "obligation",
+        true
+      ],
+      "seconds": 27.410284854000025
+    },
+    {
+      "id": "p2",
+      "correct": true,
+      "expected": [
+        "retain",
+        "contact_data",
+        "none",
+        "obligation",
+        false
+      ],
+      "seconds": 12.022458124000025
+    },
+    {
+      "id": "p3",
+      "correct": true,
+      "expected": [
+        "delete",
+        "account_data",
+        "none",
+        "obligation",
+        true
+      ],
+      "seconds": 11.544546959999991
+    },
+    {
+      "id": "p4",
+      "correct": true,
+      "expected": [
+        "delete",
+        "account_data",
+        "none",
+        "obligation",
+        false
+      ],
+      "seconds": 11.81947242299998
+    },
+    {
+      "id": "p5",
+      "correct": true,
+      "expected": [
+        "share",
+        "location_data",
+        "advertisers",
+        "permission",
+        true
+      ],
+      "seconds": 12.704535832000005
+    },
+    {
+      "id": "p6",
+      "correct": true,
+      "expected": [
+        "share",
+        "location_data",
+        "advertisers",
+        "obligation",
+        false
+      ],
+      "seconds": 13.658332615999996
+    },
+    {
+      "id": "p7",
+      "correct": false,
+      "expected": null,
+      "seconds": 13.062334194000016
+    },
+    {
+      "id": "p8",
+      "correct": false,
+      "expected": null,
+      "seconds": 13.41753456699999
+    }
+  ],
+  "counts": {
+    "total": 8,
+    "correct": 6,
+    "common_correct": 4
+  },
+  "local_replay": {
+    "guard_tests": 10,
+    "historical_tests": 40,
+    "correct_candidates": 6,
+    "blocked_incorrect": 2,
+    "obligation_conflicts_detected": 2,
+    "obligation_conflicts_expected": 2,
+    "cross_modality": "UNVERIFIED",
+    "solver_sha256": "2e45f6e39a40b66bba31f8faf4dc2faef8c2669b0e68324e04cd295aea07aa2b"
+  },
+  "limitations": [
+    "Raw inference receipts fetched from GitHub logs; separate local replay uses historical solver.",
+    "Guard evaluated retrospectively; not a new inference experiment or independent validation.",
+    "No human audit time or PoliCond comparison.",
+    "No private solver source uploaded. No production modification."
+  ]
+}
