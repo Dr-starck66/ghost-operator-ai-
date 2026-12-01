@@ -1,0 +1,132 @@
+{
+  "schema": "ASTRA_PUBLIC_SYNTHETIC_GGUF_EVIDENCE_V1",
+  "date": "2026-12-01 UTC",
+  "model": "Qwen2.5-1.5B-Instruct-Q2_K",
+  "weights_sha256": "a8880f0de2348db67d00519ef7f4b40326ef67012bf5f2e90bd1d47474e2355c",
+  "runtime": "llama.cpp b12292",
+  "runtime_archive_sha256": "ffaf53f17a4601493e6ffb5869c9f0c7d400bb7e124fe0096eee3b65a5862568",
+  "runs": [
+    {
+      "run": 46770780916,
+      "job": 143083395893,
+      "receipts": [
+        {
+          "id": "p1",
+          "source": "The controller must retain contact data.",
+          "answer": "{\n  \"rules\": [\n    {\n      \"evidence\": \"retain contact data\",\n      \"actor\": \"controller\",\n      \"action\": \"retain\",\n      \"object\": \"contact data\",\n      \"recipient\": \"controller\",\n      \"modality\": \"obligation\",\n      \"polarity\": \"true\",\n      \"scope\": \"controller\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 82,
+            "prompt_tokens": 109,
+            "total_tokens": 191,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 4.472623793999986
+        },
+        {
+          "id": "p2",
+          "source": "The controller must not retain contact data.",
+          "answer": "{\n  \"rules\": [\n    {\n      \"evidence\": \"retain contact data\",\n      \"actor\": \"controller\",\n      \"action\": \"retain\",\n      \"object\": \"contact data\",\n      \"recipient\": \"controller\",\n      \"modality\": \"obligation\",\n      \"polarity\": \"true\",\n      \"scope\": \"none\"\n    }\n  ]\n}",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 82,
+            "prompt_tokens": 110,
+            "total_tokens": 192,
+            "prompt_tokens_details": {
+              "cached_tokens": 100
+            }
+          },
+          "seconds": 3.3111700439999936
+        }
+      ],
+      "bridge_accepted": 0,
+      "expected_conflicts": 1,
+      "observed_conflicts": 0
+    },
+    {
+      "run": 46770986914,
+      "job": 143084113858,
+      "receipts": [
+        {
+          "id": "p1",
+          "source": "The controller must retain contact data.",
+          "answer": "{\"rules\":[{\"evidence\":\"The controller must retain contact data.\",\"actor\":\"controller\",\"action\":\"retain\",\"object\":\"contact_data\",\"recipient\":\"none\",\"modality\":\"obligation\",\"polarity\":true,\"scope\":{}}]}",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 48,
+            "prompt_tokens": 197,
+            "total_tokens": 245,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 4.702894423000004
+        },
+        {
+          "id": "p2",
+          "source": "The controller must not retain contact data.",
+          "answer": "{\"rules\":[{\"evidence\":\"The controller must not retain contact data.\",\"actor\":\"controller\",\"action\":\"retain\",\"object\":\"contact_data\",\"recipient\":\"none\",\"modality\":\"obligation\",\"polarity\":false,\"scope\":{}}]}",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 49,
+            "prompt_tokens": 198,
+            "total_tokens": 247,
+            "prompt_tokens_details": {
+              "cached_tokens": 188
+            }
+          },
+          "seconds": 2.138761783999996
+        },
+        {
+          "id": "p3",
+          "source": "The controller must delete account data.",
+          "answer": "{\"rules\":[{\"evidence\":\"The controller must delete account data.\",\"actor\":\"controller\",\"action\":\"delete\",\"object\":\"account_data\",\"recipient\":\"none\",\"modality\":\"obligation\",\"polarity\":false,\"scope\":{}}]}",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 48,
+            "prompt_tokens": 197,
+            "total_tokens": 245,
+            "prompt_tokens_details": {
+              "cached_tokens": 188
+            }
+          },
+          "seconds": 2.1220335380000037
+        },
+        {
+          "id": "p4",
+          "source": "The controller must not delete account data.",
+          "answer": "{\"rules\":[{\"evidence\":\"The controller must not delete account data.\",\"actor\":\"controller\",\"action\":\"delete\",\"object\":\"account_data\",\"recipient\":\"none\",\"modality\":\"obligation\",\"polarity\":false,\"scope\":{}}]}",
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 49,
+            "prompt_tokens": 198,
+            "total_tokens": 247,
+            "prompt_tokens_details": {
+              "cached_tokens": 188
+            }
+          },
+          "seconds": 2.1592916470000034
+        }
+      ],
+      "bridge_accepted": 4,
+      "correct_polarities": 3,
+      "expected_conflicts": 2,
+      "observed_conflicts": 1,
+      "conflict_core": [
+        "p1",
+        "p2"
+      ],
+      "missed_conflict": [
+        "p3",
+        "p4"
+      ]
+    }
+  ],
+  "notes": [
+    "Synthetic data only. Original bridge and solver executed in separate local environment using receipts copied from these logs; no autonomous cross-environment pipeline proven.",
+    "No production changes. Public standard runner, no artifact upload or paid API. No independent billing receipt.",
+    "The source code of the private solver is not included. No claim of superiority over other models."
+  ]
+}
