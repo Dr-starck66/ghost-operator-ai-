@@ -1,0 +1,46 @@
+{
+  "schema": "ASTRA_MISTRAL_PRIVACY_PREFLIGHT_V1",
+  "model": "dolphin-mistral:7b-v2.8-q4_K_M",
+  "manifest_sha256": "9664319c8300b475fb4aa2ee7c67c415bbb9dff7034c3fcf4e85937cdaaa2584",
+  "gguf_sha256": "8992011e8216b55f7cbebea2703ad09b83d41f88bb600fc1d8def35380b1dcbc",
+  "runtime": "llama.cpp b12292",
+  "runs": [
+    {
+      "id": 46772129848,
+      "job": 143088089411,
+      "download": "PASS",
+      "server_health": "PASS",
+      "inference": "FAIL",
+      "error": "HTTP 400 Bad Request",
+      "receipts": 0
+    },
+    {
+      "id": 46772288908,
+      "job": 143088640528,
+      "download": "PASS",
+      "server_health": "PASS",
+      "inference": "FAIL",
+      "error": "Failed to initialize samplers: std::exception",
+      "detail": "chat template generated grammar root containing assistant prefix; error initializing grammar sampler",
+      "receipts": 0
+    },
+    {
+      "id": 46772477975,
+      "job": 143089296007,
+      "correction": "Native completion endpoint with explicit ChatML and JSON schema",
+      "result": "UNVERIFIED at time of record"
+    }
+  ],
+  "baseline_qwen": {
+    "run": 46770986914,
+    "correct": 3,
+    "total": 4,
+    "contradictory_pairs_detected": 1,
+    "total_contradictory_pairs": 2
+  },
+  "notes": [
+    "Public synthetic clauses only; no private solver source uploaded.",
+    "GitHub standard runner; no paid API. Billing statement not retrieved.",
+    "Results are not a benchmark against PoliCond."
+  ]
+}
