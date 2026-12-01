@@ -35,9 +35,9 @@ jobs:
           bin="$(find . -type f -name llama-server -print -quit)"
           test -n "$bin"
           export LD_LIBRARY_PATH="$(dirname "$bin"):${LD_LIBRARY_PATH:-}"
-          "$bin" --model model.gguf --host 127.0.0.1 --port 18711 --threads 2 --ctx-size 2048 --parallel 1 --no-webui > server.log 2>&1 &
+          "$bin" --model model.gguf --host 127.0.0.1 --port 18711 --threads 2 --ctx-size 2048 --parallel 1 --chat-template chatml --no-webui > server.log 2>&1 &
           pid=$!
-          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          trap 'status=$?; if [ "$status" -ne 0 ]; then tail -n 100 server.log; fi; kill "$pid" 2>/dev/null || true' EXIT
           for i in $(seq 1 60); do
             kill -0 "$pid"
             if curl -fsS http://127.0.0.1:18711/health >/dev/null 2>&1; then break; fi
@@ -45,7 +45,7 @@ jobs:
           done
           curl -fsS http://127.0.0.1:18711/health
           python - <<'PY'
-          import json, urllib.request, time
+          import json, urllib.request, urllib.error, time
           prompt = ('Return a JSON object with rules. Extract explicit statements only. '
                     'Use lowercase snake_case for identifiers. Evidence must be the whole exact source sentence. '
                     'actor is the stated actor; recipient is none if no recipient is stated. '
@@ -64,8 +64,12 @@ jobs:
               payload = dict(messages=[dict(role='system',content=prompt),dict(role='user',content=source)],temperature=0,seed=42,max_tokens=256,stream=False,response_format={'type':'json_schema','schema':schema})
               start=time.monotonic()
               req=urllib.request.Request('http://127.0.0.1:18711/v1/chat/completions',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'})
-              with urllib.request.urlopen(req,timeout=180) as r:
-                  d=json.load(r)
+              try:
+                  with urllib.request.urlopen(req,timeout=180) as r:
+                      d=json.load(r)
+              except urllib.error.HTTPError as e:
+                  print('ASTRA_HTTP_ERROR', e.code, e.read(8192).decode(errors='replace'), flush=True)
+                  raise
               answer=d['choices'][0]['message']['content']
               print('ASTRA_LIVE_RECEIPT '+json.dumps(dict(id=key,source=source,answer=answer,finish_reason=d['choices'][0]['finish_reason'],usage=d.get('usage'),seconds=time.monotonic()-start)),flush=True)
               if not answer.strip(): raise RuntimeError('Empty completion')
