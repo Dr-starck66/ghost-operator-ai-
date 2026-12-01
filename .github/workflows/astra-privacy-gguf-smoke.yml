@@ -61,16 +61,16 @@ jobs:
           item={'type':'object','properties':props,'required':keys,'additionalProperties':False}
           schema={'type':'object','properties':{'rules':{'anyOf':[{'type':'array','items':item,'minItems':1,'maxItems':2},{'type':'null'}]}},'required':['rules'],'additionalProperties':False}
           for key, source in [('p1','The controller must retain contact data.'),('p2','The controller must not retain contact data.'),('p3','The controller must delete account data.'),('p4','The controller must not delete account data.'),('p5','The controller may share location data with advertisers.'),('p6','The controller must not share location data with advertisers.'),('p7','The controller must retain contact data if consent is granted.'),('p8','The controller must delete account data unless retention is required by law.')]:
-              payload = dict(messages=[dict(role='system',content=prompt),dict(role='user',content=source)],temperature=0,seed=42,max_tokens=256,stream=False,response_format={'type':'json_schema','schema':schema})
+              payload = dict(prompt='<|im_start|>system\n'+prompt+'<|im_end|>\n<|im_start|>user\n'+source+'<|im_end|>\n<|im_start|>assistant\n',temperature=0,seed=42,n_predict=256,stream=False,json_schema=schema,stop=['<|im_end|>'])
               start=time.monotonic()
-              req=urllib.request.Request('http://127.0.0.1:18711/v1/chat/completions',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'})
+              req=urllib.request.Request('http://127.0.0.1:18711/completion',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'})
               try:
                   with urllib.request.urlopen(req,timeout=180) as r:
                       d=json.load(r)
               except urllib.error.HTTPError as e:
                   print('ASTRA_HTTP_ERROR', e.code, e.read(8192).decode(errors='replace'), flush=True)
                   raise
-              answer=d['choices'][0]['message']['content']
-              print('ASTRA_LIVE_RECEIPT '+json.dumps(dict(id=key,source=source,answer=answer,finish_reason=d['choices'][0]['finish_reason'],usage=d.get('usage'),seconds=time.monotonic()-start)),flush=True)
+              answer=d['content']
+              print('ASTRA_LIVE_RECEIPT '+json.dumps(dict(id=key,source=source,answer=answer,finish_reason='length' if d.get('stopped_limit') or d.get('stop_type')=='limit' else 'stop' if d.get('stop') is True else 'unknown',usage={'completion_tokens':d.get('tokens_predicted'),'prompt_tokens':d.get('tokens_evaluated')},seconds=time.monotonic()-start)),flush=True)
               if not answer.strip(): raise RuntimeError('Empty completion')
           PY
