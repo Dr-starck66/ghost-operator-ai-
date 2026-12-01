@@ -1,4 +1,4 @@
-name: ASTRA isolated open-weight inference smoke test
+name: ASTRA Mistral 7B privacy inference comparison
 on:
   push:
     branches: ['astra/privacy-gguf-smoke-20261202']
@@ -8,7 +8,7 @@ permissions:
 jobs:
   inference:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Download previously pinned public GGUF and runtime
         shell: bash
@@ -19,8 +19,14 @@ jobs:
           curl -fL --retry 1 --max-time 180 https://github.com/ggml-org/llama.cpp/releases/download/b12292/llama-b12292-bin-ubuntu-x64.tar.gz -o runtime.tgz
           echo 'ffaf53f17a4601493e6ffb5869c9f0c7d400bb7e124fe0096eee3b65a5862568  runtime.tgz' | sha256sum -c -
           tar xzf runtime.tgz
-          curl -fL --retry 1 --max-time 240 https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q2_K.gguf -o model.gguf
-          echo 'a8880f0de2348db67d00519ef7f4b40326ef67012bf5f2e90bd1d47474e2355c  model.gguf' | sha256sum -c -
+          curl -fsSL --max-time 60 https://registry.ollama.ai/v2/library/dolphin-mistral/manifests/7b-v2.8-q4_K_M -o manifest.json
+          echo '9664319c8300b475fb4aa2ee7c67c415bbb9dff7034c3fcf4e85937cdaaa2584  manifest.json' | sha256sum -c -
+          digest=$(python -c 'import json; d=json.load(open("manifest.json")); a=[x for x in d["layers"] if x["mediaType"]=="application/vnd.ollama.image.model"]; assert len(a)==1; print(a[0]["digest"])')
+          [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]
+          echo "ASTRA_MODEL_LAYER $digest"
+          curl -fL --retry 1 --max-time 600 "https://registry.ollama.ai/v2/library/dolphin-mistral/blobs/$digest" -o model.gguf
+          echo "${digest#sha256:}  model.gguf" | sha256sum -c -
+          head -c 4 model.gguf | grep -q GGUF
       - name: Real local inference with synthetic text only
         shell: bash
         run: |
@@ -54,11 +60,11 @@ jobs:
           props.update(modality={'enum':['obligation','practice','permission']},polarity={'type':'boolean'},scope={'type':'object','properties':{},'additionalProperties':False})
           item={'type':'object','properties':props,'required':keys,'additionalProperties':False}
           schema={'type':'object','properties':{'rules':{'anyOf':[{'type':'array','items':item,'minItems':1,'maxItems':2},{'type':'null'}]}},'required':['rules'],'additionalProperties':False}
-          for key, source in [('p1','The controller must retain contact data.'),('p2','The controller must not retain contact data.'),('p3','The controller must delete account data.'),('p4','The controller must not delete account data.')]:
+          for key, source in [('p1','The controller must retain contact data.'),('p2','The controller must not retain contact data.'),('p3','The controller must delete account data.'),('p4','The controller must not delete account data.'),('p5','The controller may share location data with advertisers.'),('p6','The controller must not share location data with advertisers.'),('p7','The controller must retain contact data if consent is granted.'),('p8','The controller must delete account data unless retention is required by law.')]:
               payload = dict(messages=[dict(role='system',content=prompt),dict(role='user',content=source)],temperature=0,seed=42,max_tokens=256,stream=False,response_format={'type':'json_schema','schema':schema})
               start=time.monotonic()
               req=urllib.request.Request('http://127.0.0.1:18711/v1/chat/completions',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json'})
-              with urllib.request.urlopen(req,timeout=90) as r:
+              with urllib.request.urlopen(req,timeout=180) as r:
                   d=json.load(r)
               answer=d['choices'][0]['message']['content']
               print('ASTRA_LIVE_RECEIPT '+json.dumps(dict(id=key,source=source,answer=answer,finish_reason=d['choices'][0]['finish_reason'],usage=d.get('usage'),seconds=time.monotonic()-start)),flush=True)
