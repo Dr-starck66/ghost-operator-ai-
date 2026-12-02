@@ -8,7 +8,7 @@ function discourseGraph(text, bindPurpose) {
   const nodes=[],edges=[],events=[],refs=[];
   const span=(s,start,length)=>({start:s.start+start,length});
   const add=(kind,s,offset,length,extra={})=>{const n={id:"n"+nodes.length,kind,sentence:s.index,span:span(s,offset,length),...extra};nodes.push(n);return n};
-  const actionRx=/^(?<actor>we|the controller|our app|our company|our service)\s+(?:(?<modal>may|can|will|must|shall|do not|will not|must not|shall not|never)\s+)?(?<action>collect|use|process|share|disclose|retain|store|receive|obtain|delete|sell|protect|gather)\s+/id;
+  const actionRx=/^(?<actor>we|the controller|our app|our company|our service)\s+(?:also\s+)?(?:(?<modal>may|can|will|must|shall|do not|will not|must not|shall not|never)\s+)?(?:also\s+)?(?<action>collect|use|process|share|disclose|retain|store|receive|obtain|delete|sell|protect|gather)\s+/id;
   const dataRx=/^(?:(?:your|the|an alternate|an alternative|a|an|certain)\s+)?(?:precise geolocation information|device location data|device information|device data|location information|location data|personal information|personal data|contact information|contact data|email address(?:es)?|phone numbers?|ip address(?:es)?|account information|account data|usage information|usage data|payment information|payment details|anonymized information|anonymous data|cookies|information|data)(?:\s+(?:and|or)\s+(?:(?:your|the|an alternate|a|an|certain)\s+)?(?:email address(?:es)?|phone numbers?|contact information|personal information|device data|location data))?(?=$|[\s.,;])/i;
   const referenceRx=/\b(this information|these data|this data|such information|such data|these purposes|this purpose|such purposes|these partners|our partners|these third parties|these companies)\b/gi;
   const kindOf=x=>/purpose/i.test(x)?"purpose":/partners|parties|companies/i.test(x)?"recipient":"data";
@@ -17,18 +17,20 @@ function discourseGraph(text, bindPurpose) {
   for(const s of sentences){
     const t=s.text,act=actionRx.exec(t), prior=sentences[s.index-1],prevNodes=prior?nodes.filter(n=>n.sentence===prior.index&&n.explicit===true):[];
     const gap=prior?text.slice(prior.start+prior.length,s.start):"";
-    const blocked=!prior||/\S/.test(gap)||/\n\s*\n/.test(gap)||barrier.test(prior.text)||barrier.test(t);
+    const tableLike=/\b(?:Data Source Legal basis|Purpose for which data is used|Entity name Services performed Entity location)\b/i.test(text);
+    const blocked=!prior||tableLike||t.length>300||prior.length>300||/\S/.test(gap)||/\n\s*\n/.test(gap)||barrier.test(prior.text)||barrier.test(t);
     const currentRefs=[];
     for(const m of t.matchAll(referenceRx)){
       const kind=kindOf(m[0]),node=add("reference",s,m.index,m[0].length,{target_kind:kind});
       // Resolve only within the previous sentence, using explicitly introduced mentions.
       let candidates=blocked?[]:prevNodes.filter(n=>n.kind===kind);
       if(kind==="recipient")candidates=candidates.filter(n=>/^(?:our )?(?:social media and analytics |advertising |business |third.party )?partners$/i.test(text.slice(n.span.start,n.span.start+n.span.length))&&/partners/i.test(m[0])||/third parties/i.test(m[0])&&/third parties/i.test(text.slice(n.span.start,n.span.start+n.span.length))||/companies/i.test(m[0])&&/companies/i.test(text.slice(n.span.start,n.span.start+n.span.length)));
-      if(kind==="purpose"&&act)candidates=candidates.filter(n=>n.actor===actorNorm(act.groups.actor));
+      if(kind==="purpose"){const purposeActor=act?.groups.actor??/^for (?:this purpose|these purposes|such purposes)\s*,?\s*(we|the controller|our company)\b/i.exec(t)?.[1];candidates=purposeActor?candidates.filter(n=>n.actor===actorNorm(purposeActor)):[];}
       // A local explicit mention in the same sentence can compete; no forward binding.
       const earlier=t.slice(0,m.index);
       const competing=kind==="data"&&/\b(?:personal (?:data|information)|contact information|email address|phone number|device data|location data|payment details)\b/i.test(earlier);
-      const resolved=candidates.length===1&&!competing;
+      const sameKindRefs=[...t.matchAll(referenceRx)].filter(x=>kindOf(x[0])===kind).length;
+      const resolved=candidates.length===1&&!competing&&sameKindRefs===1;
       const rec={reference:node.id,sentence:s.index,kind,span:node.span,antecedent:resolved?candidates[0].id:null,status:resolved?"CANDIDATE_REVIEW":competing?"LOCAL_COMPETITOR":blocked?"BOUNDARY":candidates.length>1?"AMBIGUOUS":"NO_EXPLICIT_ANTECEDENT",candidate_count:candidates.length};
       if(resolved)edges.push({from:node.id,to:candidates[0].id,type:"possible_coreference",status:"REVIEW_REQUIRED"});
       refs.push(rec);currentRefs.push(rec);
@@ -59,9 +61,15 @@ function discourseGraph(text, bindPurpose) {
       const rp=/\bwith\s+(?<r>(?:our\s+)?(?:social media and analytics\s+|advertising\s+|business\s+|third.party\s+)?partners|third parties|third.party companies)\b/id.exec(t);
       if(rp&&/^(share|disclose|sell)$/.test(act.groups.action.toLowerCase()))recipient=add("recipient",s,rp.indices.groups.r[0],rp.groups.r.length,{explicit:true,actor:owner});
       const dr=currentRefs.find(r=>r.kind==="data"&&r.span.start===s.start+act[0].length),pr=currentRefs.find(r=>r.kind==="purpose");
-      if((dr?.antecedent||pr?.antecedent)&&!t.includes(';')){
+      // Preserve an explicit coordinated goal even when the data antecedent is unknown.
+      // This is a purpose mention, not a fully grounded processing event.
+      const directPurpose=/^(?:this information|this data|these data|such information|such data)\s+(?:in order to|to)\s+(?<p>[^.!?;]+?)[.!?;]?$/id.exec(rest);
+      if(directPurpose&&!/\b(?:if|unless|when|except|where|subject to)\b/i.test(directPurpose.groups.p)&&!t.includes(';')&&!tableLike&&t.length<=300&&/^(?:analyze|analyse|improve|provide|make|deliver|send|protect|prevent|support|process|comply|verify|maintain|operate|develop)\b/i.test(directPurpose.groups.p)){
+        explicitPurpose=add("purpose",s,act[0].length+directPurpose.indices.groups.p[0],directPurpose.groups.p.length,{explicit:true,actor:owner,group:"verbatim_goal"});
+      }
+      if((dr?.antecedent||pr?.antecedent)&&!t.includes(';')&&!tableLike){
         const purposeMatch=/\b(?:in order to|to|for)\s+(?<p>[^.!?;]+?)[.!?;]?$/id.exec(rest);
-        if(purposeMatch&&!pr&&!/\b(?:if|unless|when|except|where|subject to|and|or|but)\b/i.test(purposeMatch.groups.p)&&/^(?:provide|make|deliver|send|protect|prevent|improve|support|process|comply|verify|maintain|operate|marketing|advertising|security|analytics)\b/i.test(purposeMatch.groups.p)){
+        if(purposeMatch&&!explicitPurpose&&!pr&&!/\b(?:if|unless|when|except|where|subject to|and|or|but)\b/i.test(purposeMatch.groups.p)&&/^(?:provide|make|deliver|send|protect|prevent|improve|support|process|comply|verify|maintain|operate|marketing|advertising|security|analytics)\b/i.test(purposeMatch.groups.p)){
           explicitPurpose=add("purpose",s,act[0].length+purposeMatch.indices.groups.p[0],purposeMatch.groups.p.length,{explicit:true,actor:owner});
         }
         const dataNode=explicitData?.id??dr?.antecedent??null,purposeNode=explicitPurpose?.id??pr?.antecedent??null;
