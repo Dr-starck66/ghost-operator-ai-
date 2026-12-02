@@ -1,0 +1,73 @@
+{
+  "schema": "ASTRA_ONTOLOGY_PRIORITY_V1",
+  "source_blob": "7f40cbf454de7ab2709213e0c886b15dedbd0e8b",
+  "split": {
+    "method": "Unicode document FNV-1a-style hash modulo 4; zero => test",
+    "dev": {
+      "docs": 66,
+      "pairs": 285
+    },
+    "test": {
+      "docs": 29,
+      "pairs": 125
+    }
+  },
+  "metrics": {
+    "dev": {
+      "old": {
+        "tp": 29,
+        "fp": 69,
+        "tn": 130,
+        "fn": 57
+      },
+      "priority": {
+        "tp": 15,
+        "fp": 34,
+        "tn": 165,
+        "fn": 71
+      }
+    },
+    "test": {
+      "old": {
+        "tp": 8,
+        "fp": 22,
+        "tn": 64,
+        "fn": 31
+      },
+      "priority": {
+        "tp": 7,
+        "fp": 8,
+        "tn": 78,
+        "fn": 32
+      }
+    },
+    "all": {
+      "old": {
+        "tp": 37,
+        "fp": 91,
+        "tn": 194,
+        "fn": 88
+      },
+      "priority": {
+        "tp": 22,
+        "fp": 42,
+        "tn": 243,
+        "fn": 103
+      }
+    }
+  },
+  "verification": {
+    "local_tests": 73,
+    "solver_sha256_checked": true,
+    "ontology_sha256_checked": true,
+    "python_replay_pairs": 410,
+    "python_js_aggregate_agreement": true,
+    "all_original_candidates_retained": true
+  },
+  "limitations": [
+    "Previously studied corpus; retrospective document partition, alternatives inspected in both groups, not blind independent validation.",
+    "Only pre-extracted tuples; purpose missing as separate field. Lexical condition inclusion does not prove semantic scope. Explicit actor category not identity proof.",
+    "Raw CSV not available locally; normalized fields and original labels transferred in reversible encoding and replayed using actual Python module. Original source blob not independently recomputed locally.",
+    "Prioritization only, no elimination of original candidate queue, no human time measured, no Mistral rerun, no legal proof. No source rows redistributed."
+  ]
+}
