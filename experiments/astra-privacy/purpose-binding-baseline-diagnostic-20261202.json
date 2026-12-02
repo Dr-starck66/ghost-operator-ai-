@@ -1,0 +1,202 @@
+{
+  "schema": "ASTRA_PURPOSE_BINDING_BASELINE_V1",
+  "binder_blob": "227229cffae2290b607b0d43c806e1a0acc5792d",
+  "source_blob": "028d7aa4c1ca98100cbd7ffbfeadf297d0b374e1",
+  "results": [
+    {
+      "id": 703,
+      "expected": true,
+      "detected": true,
+      "exact": true,
+      "bindings": [
+        {
+          "actor": "we",
+          "action": "use",
+          "object": "age",
+          "recipient": null,
+          "modality": "permission",
+          "polarity": true,
+          "purpose_category": "unknown",
+          "scope": "not_explicit",
+          "evidence": {
+            "start": 0,
+            "length": 95
+          },
+          "actor_span": {
+            "start": 0,
+            "length": 2
+          },
+          "action_span": {
+            "start": 7,
+            "length": 3
+          },
+          "object_span": {
+            "start": 11,
+            "length": 19
+          },
+          "purpose_span": {
+            "start": 34,
+            "length": 61
+          },
+          "scope_span": null,
+          "status": "CANDIDATE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": 2476,
+      "expected": false,
+      "detected": false,
+      "exact": true,
+      "bindings": []
+    },
+    {
+      "id": 3284,
+      "expected": true,
+      "detected": false,
+      "exact": false,
+      "bindings": []
+    },
+    {
+      "id": 4013,
+      "expected": true,
+      "detected": true,
+      "exact": true,
+      "bindings": [
+        {
+          "actor": "we",
+          "action": "share",
+          "object": "generic_information",
+          "recipient": "third_parties",
+          "modality": "permission",
+          "polarity": true,
+          "purpose_category": "advertising",
+          "scope": "not_explicit",
+          "evidence": {
+            "start": 0,
+            "length": 103
+          },
+          "actor_span": {
+            "start": 0,
+            "length": 2
+          },
+          "action_span": {
+            "start": 7,
+            "length": 5
+          },
+          "object_span": {
+            "start": 13,
+            "length": 11
+          },
+          "purpose_span": {
+            "start": 56,
+            "length": 47
+          },
+          "scope_span": null,
+          "status": "CANDIDATE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": 5530,
+      "expected": false,
+      "detected": false,
+      "exact": true,
+      "bindings": []
+    },
+    {
+      "id": 5759,
+      "expected": true,
+      "detected": true,
+      "exact": true,
+      "bindings": [
+        {
+          "actor": "we",
+          "action": "use",
+          "object": "email",
+          "recipient": null,
+          "modality": "permission",
+          "polarity": true,
+          "purpose_category": "unknown",
+          "scope": "consent",
+          "evidence": {
+            "start": 0,
+            "length": 98
+          },
+          "actor_span": {
+            "start": 0,
+            "length": 2
+          },
+          "action_span": {
+            "start": 7,
+            "length": 3
+          },
+          "object_span": {
+            "start": 16,
+            "length": 13
+          },
+          "purpose_span": {
+            "start": 33,
+            "length": 43
+          },
+          "scope_span": {
+            "start": 77,
+            "length": 21
+          },
+          "status": "CANDIDATE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": 8134,
+      "expected": false,
+      "detected": false,
+      "exact": true,
+      "bindings": []
+    },
+    {
+      "id": 8298,
+      "expected": true,
+      "detected": true,
+      "exact": true,
+      "bindings": [
+        {
+          "actor": "we",
+          "action": "share",
+          "object": "personal_info",
+          "recipient": "third_parties",
+          "modality": "practice",
+          "polarity": false,
+          "purpose_category": "advertising",
+          "scope": "not_explicit",
+          "evidence": {
+            "start": 0,
+            "length": 95
+          },
+          "actor_span": {
+            "start": 0,
+            "length": 2
+          },
+          "action_span": {
+            "start": 10,
+            "length": 5
+          },
+          "object_span": {
+            "start": 16,
+            "length": 20
+          },
+          "purpose_span": {
+            "start": 60,
+            "length": 35
+          },
+          "scope_span": null,
+          "status": "CANDIDATE_REVIEW"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Exact-span comparison adapter includes possessive preceding canonical object and known recipient span. This adapter does not alter parser or ranking results. Frozen before reading new LLM outputs.",
+    "Selected diagnostic clauses, manual internal references, not independent."
+  ]
+}
