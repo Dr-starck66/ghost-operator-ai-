@@ -1,0 +1,242 @@
+{
+  "schema": "ASTRA_POLICOND_TRIAGE_PILOT_V1",
+  "run": 46776274251,
+  "corpus_blob": "b67f2cf7f79bd4d081bc56c5a740e34a7fcdb90d",
+  "selection": "8 evenly spaced eligible distinct-document rows, previous 14 documents excluded, total context length <=1200, labels withheld from inference",
+  "receipts": [
+    {
+      "id": 7,
+      "source_sha256": [
+        "a30258724005283bd258715fc198e4c4031ba4da2f2ccb4be00c5a9c487d8439",
+        "d84c107ab895ef321d5af8b5bced401d13d127b033f2c89cfff043208804eccb"
+      ],
+      "finish": "stop",
+      "tokens": 32,
+      "raw_decision": "no_candidate",
+      "decision": "no_candidate",
+      "condition_relation": "not_applicable",
+      "spans": [
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        },
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        }
+      ],
+      "seconds": 38.47339449799999,
+      "reference": 0
+    },
+    {
+      "id": 40,
+      "source_sha256": [
+        "44fd48c09b15b0c81d3c379f120232a7b71b0880b48e28c08231a2da1671af86",
+        "44fd48c09b15b0c81d3c379f120232a7b71b0880b48e28c08231a2da1671af86"
+      ],
+      "finish": "stop",
+      "tokens": 29,
+      "raw_decision": "no_candidate",
+      "decision": "no_candidate",
+      "condition_relation": "overlap",
+      "spans": [
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        },
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        }
+      ],
+      "seconds": 21.796731973999982,
+      "reference": 1
+    },
+    {
+      "id": 59,
+      "source_sha256": [
+        "92757673d15be24f1aea2dd6b6f522847abca7c8d1a989c6e19ea0d6bb27e923",
+        "cf05c6b64f8500b10e4f2ac3bb7e9d5d7273260da6d53d39e3c2558befc4c032"
+      ],
+      "finish": "stop",
+      "tokens": 32,
+      "raw_decision": "no_candidate",
+      "decision": "no_candidate",
+      "condition_relation": "not_applicable",
+      "spans": [
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        },
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        }
+      ],
+      "seconds": 21.647071683999997,
+      "reference": 0
+    },
+    {
+      "id": 105,
+      "source_sha256": [
+        "86331b75aae5ccd62670d8c9a864da2ddbf021739bb6cbc7eb5965953cfe4965",
+        "ec0d6875df2e230232767bc327182114b24721a83e06e095eee91256ad638b5d"
+      ],
+      "finish": "stop",
+      "tokens": 32,
+      "raw_decision": "no_candidate",
+      "decision": "no_candidate",
+      "condition_relation": "not_applicable",
+      "spans": [
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        },
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        }
+      ],
+      "seconds": 13.768046439000003,
+      "reference": 1
+    },
+    {
+      "id": 134,
+      "source_sha256": [
+        "ecc772812f80722dbe2a7342cade1143ea29d8c4d11bfadcfb0f6c63165935a1",
+        "fe81c4f3d5f891f400998f0bfd7907176ec549aabfc78ff8427b6a421d00ab96"
+      ],
+      "finish": "stop",
+      "tokens": 32,
+      "raw_decision": "no_candidate",
+      "decision": "no_candidate",
+      "condition_relation": "not_applicable",
+      "spans": [
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        },
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        }
+      ],
+      "seconds": 21.633507546000004,
+      "reference": 0
+    },
+    {
+      "id": 174,
+      "source_sha256": [
+        "11d2156af8eb0001853d6af38fbab1e4eb1a30022e7ea3f5b1610062a9cc6574",
+        "9f295ccb7fd55629434251cc38afae23e19c47e5edaf83a79fd2dfb08656a3f7"
+      ],
+      "finish": "stop",
+      "tokens": 32,
+      "raw_decision": "no_candidate",
+      "decision": "no_candidate",
+      "condition_relation": "not_applicable",
+      "spans": [
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        },
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        }
+      ],
+      "seconds": 17.412147188999995,
+      "reference": 0
+    },
+    {
+      "id": 211,
+      "source_sha256": [
+        "2a154ee8d812ac557cfa5d2a56eab790c3e8f549c682faabfeaf04a3a367bfe4",
+        "778bc949bdc502838da68fc0644af22c42dbe504ad84f2f1d6eab25c2d7684c7"
+      ],
+      "finish": "stop",
+      "tokens": 32,
+      "raw_decision": "no_candidate",
+      "decision": "no_candidate",
+      "condition_relation": "not_applicable",
+      "spans": [
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        },
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        }
+      ],
+      "seconds": 23.996756374,
+      "reference": 0
+    },
+    {
+      "id": 239,
+      "source_sha256": [
+        "ef8de8891f509dfac1e779a207fe7e4fe51d13d603bd54576cacb40b0210f2d3",
+        "747e223e90f9b773224a9107c0ee55176be6ada081ba68072c3e847ae5a054c4"
+      ],
+      "finish": "stop",
+      "tokens": 32,
+      "raw_decision": "no_candidate",
+      "decision": "no_candidate",
+      "condition_relation": "not_applicable",
+      "spans": [
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        },
+        {
+          "start": -1,
+          "length": 0,
+          "unique": false
+        }
+      ],
+      "seconds": 14.608513678999998,
+      "reference": 0
+    }
+  ],
+  "metrics": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "tn": 6,
+    "abstentions": 0,
+    "recall": 0,
+    "precision": null,
+    "f1": 0,
+    "mean_seconds": 21.667021172874996
+  },
+  "limitations": [
+    "Direct candidate triage, not a verified formal contradiction proof. No-candidate is not proof of consistency.",
+    "No comparison with PoliCond F1 on identical benchmark tasks, no human audit timing.",
+    "No source text redistributed. All four jobs completed."
+  ],
+  "diagnosis": [
+    {
+      "id": 40,
+      "issue": "Identical contexts; the reference positive involves distinction between ordinary or monetary sale and California statutory treatment; pair-level opposite-commitment prompt may miss internal or definitional conflict."
+    },
+    {
+      "id": 105,
+      "issue": "Reference positive relates to tracking, indirect identification and privacy rights; exact semantic relationship and applicability require ontology/context review."
+    }
+  ]
+}
