@@ -1,0 +1,4126 @@
+{
+  "schema": "ASTRA_DISCOURSE_COVERAGE_V1",
+  "source_commit": "3c4d09f085fad1fd075e2100e092ca5c6f5f0343",
+  "pair_blob": "7f40cbf454de7ab2709213e0c886b15dedbd0e8b",
+  "context_blob": "028d7aa4c1ca98100cbd7ffbfeadf297d0b374e1",
+  "graph_blob": "5f85546db7c91cf25c4367f69beff99bff2ed0d7",
+  "binder_blob": "9f728e13acda3536e01bcc4756820ee42b3465ba",
+  "script_blob": "febc2093f62c7f8955065bfd3396ca16683c0484",
+  "result": {
+    "summary": {
+      "contexts": 390,
+      "pairs": 410,
+      "baselineContexts": 5,
+      "baselineEvents": 5,
+      "graphExplicitContexts": 5,
+      "graphContexts": 5,
+      "referenceEventContexts": 0,
+      "referenceEvents": 0,
+      "contextsWithRefs": 106,
+      "contextsWithLinks": 1,
+      "byKind": {
+        "recipient": {
+          "total": 34,
+          "linked": 0
+        },
+        "data": {
+          "total": 108,
+          "linked": 1
+        },
+        "purpose": {
+          "total": 7,
+          "linked": 0
+        }
+      },
+      "invalidOffsetsOrEdges": 0
+    },
+    "results": [
+      {
+        "id": "182",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "188",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "293",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "303",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "291",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "262",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "323",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "451",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "474",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "436",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "557",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "602",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "531",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "517",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "523",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "616",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "619",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "703",
+        "original": 1,
+        "explicitEvents": 1,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "768",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "purpose": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "946",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1030",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "928",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "982",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1017",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "900",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1006",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "941",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "923",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "995",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1033",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1308",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1382",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1244",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1370",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1224",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1380",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1307",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1319",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1429",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1451",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1428",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1469",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1553",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1567",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1504",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1511",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1550",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1566",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1569",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1657",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1728",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1803",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "purpose": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1656",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1666",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1859",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1881",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1857",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1885",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1898",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1865",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1867",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1870",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "1983",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2087",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2096",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2008",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2021",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2022",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2099",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2006",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2170",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2238",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2177",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2226",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2191",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2224",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2273",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2293",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2372",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2383",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2396",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2421",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2468",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          },
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2481",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2472",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2477",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2464",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2476",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2528",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2542",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2512",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2532",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2538",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2517",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2541",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2678",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2731",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2751",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2790",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2769",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "2785",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3361",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3622",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3178",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3211",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3680",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3758",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3525",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3693",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3778",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3168",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3247",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3776",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3142",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3253",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3611",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3365",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3720",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3541",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          },
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3685",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3437",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 3,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3743",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3401",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3654",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3284",
+        "original": 1,
+        "explicitEvents": 1,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3532",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3609",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3052",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3338",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3810",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3849",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3881",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3910",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3874",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "3896",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4000",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4013",
+        "original": 1,
+        "explicitEvents": 1,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4006",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4027",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4065",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4081",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4089",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4112",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4119",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4111",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4185",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4186",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4393",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4516",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4481",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4524",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4371",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4493",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4370",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4401",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4411",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 20,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4575",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4583",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4547",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4638",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4668",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4693",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4758",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4761",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4750",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4819",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4845",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 2,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4848",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "purpose": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4881",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "4983",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5005",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5098",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5101",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "purpose": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5057",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5091",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5034",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5038",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5080",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5026",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5100",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "purpose": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5176",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5187",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5280",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5283",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5612",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5675",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5568",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5540",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5702",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5586",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5522",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5527",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5530",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5559",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5672",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5670",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5717",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5759",
+        "original": 1,
+        "explicitEvents": 1,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5795",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5894",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5812",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5846",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          },
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "5980",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6013",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6060",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6177",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6065",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6131",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6078",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6178",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6085",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6275",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          },
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6296",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6292",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6229",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6311",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6442",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6525",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6471",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6445",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6527",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6582",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6569",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          },
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6588",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6625",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6714",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6649",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6796",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6729",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6645",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6930",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 3,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "6973",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7082",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 2,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7087",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7101",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7099",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7025",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7061",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7133",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "purpose": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7183",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7195",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7198",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7300",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7326",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7256",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7313",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7220",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7307",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7483",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 2,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7500",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7562",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 2,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7584",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7610",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7695",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7739",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7666",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7891",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7993",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7794",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8008",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "7991",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8002",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8095",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8096",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8109",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8134",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8179",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8289",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8298",
+        "original": 1,
+        "explicitEvents": 1,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8234",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8290",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8284",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8287",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8353",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8435",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8404",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8410",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8459",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8466",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8482",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8483",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 2,
+            "linked": 0
+          },
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8517",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8560",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8513",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8620",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8671",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8877",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8878",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8944",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "8972",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9026",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9093",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9058",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9062",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9073",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9078",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9227",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 2,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9236",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9195",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9237",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9271",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9337",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9280",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9329",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9292",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 2,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9299",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 3,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9255",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9257",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9425",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9451",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9430",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9442",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9444",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9407",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9387",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9453",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9399",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9409",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 3,
+            "linked": 1
+          }
+        },
+        "refs": [
+          {
+            "kind": "data",
+            "span": {
+              "start": 820,
+              "length": 16
+            },
+            "antecedent": {
+              "start": 376,
+              "length": 42
+            }
+          }
+        ],
+        "eventDetails": []
+      },
+      {
+        "id": "9709",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9711",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9687",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 2,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9788",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9799",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9786",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9802",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9937",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "purpose": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10008",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10047",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9989",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "9996",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10082",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10094",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10092",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10116",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10132",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10216",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10266",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10185",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10458",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10462",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10633",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10645",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10640",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10803",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10816",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10830",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10833",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10859",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10876",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10990",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11022",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11020",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "10987",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11021",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11123",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11136",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11091",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11113",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11151",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11161",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11174",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11205",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11210",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11311",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11346",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11336",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11504",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11523",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11646",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11679",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11732",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11782",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11724",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11780",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11798",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11799",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11806",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11807",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11955",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11968",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11927",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11959",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11929",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "12037",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11908",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 2,
+            "linked": 0
+          },
+          "recipient": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "11953",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "12052",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "12053",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "12102",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {},
+        "refs": [],
+        "eventDetails": []
+      },
+      {
+        "id": "12147",
+        "original": 0,
+        "explicitEvents": 0,
+        "referenceEvents": 0,
+        "byKind": {
+          "data": {
+            "total": 1,
+            "linked": 0
+          }
+        },
+        "refs": [],
+        "eventDetails": []
+      }
+    ]
+  },
+  "notes": [
+    "Candidate links and events only. No human semantic labels for coreference in PoliCond; coverage is not accuracy.",
+    "Original corpus already inspected. New graph was developed using examples and synthetic controls, not blind independent evaluation.",
+    "No source text redistributed; offsets are UTF-16. Pair labels unchanged, -1 excluded. No new LLM call or human timing.",
+    "No transitive resolution or cross-context resolution; scope unresolved for reference events. No solver changes."
+  ]
+}
