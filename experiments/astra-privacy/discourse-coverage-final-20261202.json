@@ -1,0 +1,275 @@
+{
+  "schema": "ASTRA_DISCOURSE_FINAL_RETEST",
+  "source_commit": "3c4d09f085fad1fd075e2100e092ca5c6f5f0343",
+  "pair_blob": "7f40cbf454de7ab2709213e0c886b15dedbd0e8b",
+  "context_blob": "028d7aa4c1ca98100cbd7ffbfeadf297d0b374e1",
+  "graph_blob": "eb8bd92bd82032e149352952aa2bd490e817429b",
+  "binder_blob": "9f728e13acda3536e01bcc4756820ee42b3465ba",
+  "test_blob": "0204242c00f9f4c203ebeb21ffe7606dd95788fc",
+  "regression_tests": {
+    "previous_python": 73,
+    "graph_initial": 20,
+    "initial_failures": 6,
+    "graph_corrected": 29,
+    "passed": 29
+  },
+  "target": {
+    "contexts": 390,
+    "pairs": 410,
+    "baselineContexts": 5,
+    "baselineEvents": 5,
+    "graphExplicitContexts": 5,
+    "graphContexts": 5,
+    "referenceEventContexts": 0,
+    "referenceEvents": 0,
+    "contextsWithRefs": 106,
+    "contextsWithLinks": 1,
+    "byKind": {
+      "recipient": {
+        "total": 34,
+        "linked": 1
+      },
+      "data": {
+        "total": 108,
+        "linked": 1
+      },
+      "purpose": {
+        "total": 7,
+        "linked": 0
+      }
+    },
+    "invalidOffsetsOrEdges": 0
+  },
+  "all": {
+    "contexts": 1412,
+    "pairs": 410,
+    "baselineContexts": 5,
+    "baselineEvents": 5,
+    "graphExplicitContexts": 5,
+    "graphContexts": 6,
+    "referenceEventContexts": 1,
+    "referenceEvents": 1,
+    "contextsWithRefs": 323,
+    "contextsWithLinks": 6,
+    "byKind": {
+      "recipient": {
+        "total": 113,
+        "linked": 1
+      },
+      "data": {
+        "total": 340,
+        "linked": 5
+      },
+      "purpose": {
+        "total": 20,
+        "linked": 1
+      }
+    },
+    "invalidOffsetsOrEdges": 0
+  },
+  "nonempty": [
+    {
+      "id": "1439",
+      "original": 0,
+      "explicitEvents": 0,
+      "referenceEvents": 1,
+      "byKind": {
+        "data": {
+          "total": 1,
+          "linked": 1
+        }
+      },
+      "refs": [
+        {
+          "kind": "data",
+          "span": {
+            "start": 330,
+            "length": 16
+          },
+          "antecedent": {
+            "start": 198,
+            "length": 50
+          }
+        }
+      ],
+      "eventDetails": [
+        {
+          "sentence": 5,
+          "actor": "controller",
+          "action": "use",
+          "polarity": true,
+          "modality": "practice",
+          "data": "n0",
+          "purpose": "n2",
+          "recipient": null,
+          "scope": "UNRESOLVED",
+          "status": "CANDIDATE_REVIEW",
+          "reference_based": true,
+          "dataSpan": {
+            "start": 198,
+            "length": 50
+          },
+          "purposeSpan": {
+            "start": 350,
+            "length": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "2335",
+      "original": 0,
+      "explicitEvents": 0,
+      "referenceEvents": 0,
+      "byKind": {
+        "data": {
+          "total": 1,
+          "linked": 1
+        }
+      },
+      "refs": [
+        {
+          "kind": "data",
+          "span": {
+            "start": 223,
+            "length": 16
+          },
+          "antecedent": {
+            "start": 171,
+            "length": 39
+          }
+        }
+      ],
+      "eventDetails": []
+    },
+    {
+      "id": "4421",
+      "original": 0,
+      "explicitEvents": 0,
+      "referenceEvents": 0,
+      "byKind": {
+        "data": {
+          "total": 1,
+          "linked": 1
+        }
+      },
+      "refs": [
+        {
+          "kind": "data",
+          "span": {
+            "start": 341,
+            "length": 9
+          },
+          "antecedent": {
+            "start": 285,
+            "length": 25
+          }
+        }
+      ],
+      "eventDetails": []
+    },
+    {
+      "id": "6569",
+      "original": 0,
+      "explicitEvents": 0,
+      "referenceEvents": 0,
+      "byKind": {
+        "recipient": {
+          "total": 1,
+          "linked": 1
+        },
+        "data": {
+          "total": 1,
+          "linked": 1
+        }
+      },
+      "refs": [
+        {
+          "kind": "recipient",
+          "span": {
+            "start": 114,
+            "length": 12
+          },
+          "antecedent": {
+            "start": 73,
+            "length": 39
+          }
+        },
+        {
+          "kind": "data",
+          "span": {
+            "start": 139,
+            "length": 16
+          },
+          "antecedent": {
+            "start": 14,
+            "length": 53
+          }
+        }
+      ],
+      "eventDetails": []
+    },
+    {
+      "id": "10581",
+      "original": 0,
+      "explicitEvents": 0,
+      "referenceEvents": 0,
+      "byKind": {
+        "data": {
+          "total": 1,
+          "linked": 1
+        }
+      },
+      "refs": [
+        {
+          "kind": "data",
+          "span": {
+            "start": 235,
+            "length": 16
+          },
+          "antecedent": {
+            "start": 186,
+            "length": 47
+          }
+        }
+      ],
+      "eventDetails": []
+    },
+    {
+      "id": "10880",
+      "original": 0,
+      "explicitEvents": 0,
+      "referenceEvents": 0,
+      "byKind": {
+        "data": {
+          "total": 1,
+          "linked": 0
+        },
+        "purpose": {
+          "total": 1,
+          "linked": 1
+        }
+      },
+      "refs": [
+        {
+          "kind": "purpose",
+          "span": {
+            "start": 149,
+            "length": 12
+          },
+          "antecedent": {
+            "start": 27,
+            "length": 116
+          }
+        }
+      ],
+      "eventDetails": []
+    }
+  ],
+  "notes": [
+    "Previously examined corpus; corrections based on inspected examples. Candidate links are not validated semantic accuracy.",
+    "Target is 390 distinct contexts from 410 verified pairs. All is broader source context collection, including unverified material. No reference annotations.",
+    "Two questionable links (3354 and 8497) found in previous review motivated corrections. No new contradiction evaluation or human timing.",
+    "No source text redistributed. UTF-16 offsets. No solver changes; no new model inference."
+  ]
+}
