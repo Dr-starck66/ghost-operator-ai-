@@ -1,0 +1,57 @@
+{
+  "schema": "ASTRA_ONTOLOGY_RETRIEVAL_V1",
+  "source": "https://github.com/SEG-DENSE/PoliCond/blob/3c4d09f085fad1fd075e2100e092ca5c6f5f0343/datasets/apps-PoliCond-DeepSeek/contradiction/contradiction_pair.csv",
+  "source_blob": "7f40cbf454de7ab2709213e0c886b15dedbd0e8b",
+  "graph_sha256": "becad94ef0f0852d50512a1190e4acc2e0b8e87fa8e5a4a69cdf250293dcca08",
+  "raw_label_counts": {
+    "0": 285,
+    "1": 85,
+    "2": 40,
+    "-1": 2367
+  },
+  "scored": 410,
+  "invalid": 0,
+  "baseline": {
+    "tp": 9,
+    "fp": 26,
+    "tn": 259,
+    "fn": 116,
+    "precision": 0.2571428571428571,
+    "recall": 0.072,
+    "f1": 0.1125
+  },
+  "ontology": {
+    "tp": 37,
+    "fp": 91,
+    "tn": 194,
+    "fn": 88,
+    "precision": 0.2890625,
+    "recall": 0.296,
+    "f1": 0.2924901185770751
+  },
+  "historical": [
+    {
+      "id": 475,
+      "label": 1,
+      "base": true,
+      "onto": true
+    },
+    {
+      "id": 1006,
+      "label": 1,
+      "base": false,
+      "onto": true
+    }
+  ],
+  "local": {
+    "tests": 59,
+    "solver_unchanged": true
+  },
+  "method": "JS reimplementation of frozen local screening logic, normalized input tuples, exact same actor, opposite collect actions; data aliases and conditional data relations. Scope ignored for both screeners. No legal inference from candidate match.",
+  "limitations": [
+    "Not independent blind evaluation; previously exposed examples included.",
+    "Not Mistral or end-to-end solver benchmark. No full text or original dataset republished.",
+    "EU GDPR inspired relations only; applicability and legal equivalence not assumed.",
+    "No human timing or billing statement."
+  ]
+}
