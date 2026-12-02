@@ -1,0 +1,134 @@
+{
+  "schema": "ASTRA_POLICOND_EXTERNAL_PILOT_COMPLETED_V1",
+  "run": 46773925786,
+  "corpus_blob": "b67f2cf7f79bd4d081bc56c5a740e34a7fcdb90d",
+  "receipts": [
+    {
+      "id": 5,
+      "source_sha256": [
+        "07da1f035f31dfa5ef9957e53661841d42cc44f168501ae3883fb45410a13055",
+        "7f43b6c4385cb075ef59ee22487701b43797155243648a3f8d3c06105a042224"
+      ],
+      "finish": "stop",
+      "tokens": 416,
+      "a": null,
+      "b": null,
+      "status": "REVIEW_REQUIRED",
+      "seconds": 104.63690052,
+      "reference": 0
+    },
+    {
+      "id": 32,
+      "source_sha256": [
+        "7c6300965e158368610b182b9f0646cf1cba7882761a21ec0eeed608e149928b",
+        "0e47f81be85e91ad2703115006dacf3e8b2c56fa4c9d7ee137978ca45432217a"
+      ],
+      "finish": "stop",
+      "tokens": 395,
+      "a": null,
+      "b": null,
+      "status": "REVIEW_REQUIRED",
+      "seconds": 84.01547054400001,
+      "reference": 0
+    },
+    {
+      "id": 65,
+      "source_sha256": [
+        "325a106fe728e1f487b58d84f02515cd8369fd6588618c43ff3f8ec64d3bd09d",
+        "5fb924b80fe75b82ff46414bc2ce2c6e4f906fe59be93f31b3f4600497bd75f0"
+      ],
+      "finish": "stop",
+      "tokens": 428,
+      "a": null,
+      "b": null,
+      "status": "REVIEW_REQUIRED",
+      "seconds": 85.77590387199999,
+      "reference": 0
+    },
+    {
+      "id": 118,
+      "source_sha256": [
+        "61802fc876c6010113d24a4ba89006130a87ff78a860fd32f704155fb4262902",
+        "4915795284414c88052a32d0376bf2972b98aecb4ae5fee6d6c7a52417bbe1ed"
+      ],
+      "finish": "stop",
+      "tokens": 452,
+      "a": null,
+      "b": null,
+      "status": "REVIEW_REQUIRED",
+      "seconds": 79.554117639,
+      "reference": 0
+    },
+    {
+      "id": 151,
+      "source_sha256": [
+        "ca7bf0e358fe1a033b8e03c12680754be4cc4906cb121b86b64730472b452edf",
+        "5b58c5f2df9edde90df49f65b83132f79153e5fb361777eb8761b04beded4862"
+      ],
+      "finish": "length",
+      "tokens": 512,
+      "a": null,
+      "b": null,
+      "status": "UNVERIFIED_TRUNCATED",
+      "seconds": 96.091635116,
+      "reference": 2
+    },
+    {
+      "id": 186,
+      "source_sha256": [
+        "c39b91b763f903436671227223f7c7aa8ca5f8463956ccedbac80a09290ddf66",
+        "2adaeb43c6de402ad849406f4050806c3d53ca7f01dbc32fdb328484e7c0c7b8"
+      ],
+      "finish": "stop",
+      "tokens": 438,
+      "a": null,
+      "b": null,
+      "status": "REVIEW_REQUIRED",
+      "seconds": 75.28209731800001,
+      "reference": 1
+    },
+    {
+      "id": 227,
+      "source_sha256": [
+        "6b25e053cef45732b4b80758ff8fb52ffda7c2ff918339c7e2bc62b5cc1f7551",
+        "9b36c0401b3a17b60cf7b1525ca8416e5e857a0224aad65e4602da71cc2a37c5"
+      ],
+      "finish": "stop",
+      "tokens": 442,
+      "a": null,
+      "b": null,
+      "status": "REVIEW_REQUIRED",
+      "seconds": 110.15485029500002,
+      "reference": 0
+    },
+    {
+      "id": 245,
+      "source_sha256": [
+        "8c4fa49b1bc2a5ae54456fc0f84d51118d6e40dd36ad020d9578f3a390ebc124",
+        "05c88fb2526c4bf52d9ba54bfdc0783ca02e7523759ab1e8954e4b94a2b1b056"
+      ],
+      "finish": "stop",
+      "tokens": 419,
+      "a": null,
+      "b": null,
+      "status": "REVIEW_REQUIRED",
+      "seconds": 99.22593471700003,
+      "reference": 0
+    }
+  ],
+  "summary": {
+    "total": 8,
+    "positive_reference": 2,
+    "negative_reference": 6,
+    "complete_proposals": 0,
+    "detected": 0,
+    "abstentions": 8,
+    "truncated": 1,
+    "mean_seconds": 91.84211375262498
+  },
+  "notes": [
+    "No model candidate survived validation on either side. Cannot distinguish a voluntary null from an invalid candidate cleaned to null based on the saved receipts.",
+    "Human correction time not measured.",
+    "Original source text not redistributed."
+  ]
+}
