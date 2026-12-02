@@ -1,0 +1,72 @@
+{
+  "schema": "ASTRA_CONTEXT_PURPOSE_RANKING_AUDIT_V1",
+  "source_report_blob": "41299310b6cf34f4c74fc67c6bb9457147eb3e98",
+  "positive": 39,
+  "total": 125,
+  "base_rate": 0.312,
+  "ranking": {
+    "structured": {
+      "average_precision": 0.48326936707321194,
+      "top": [
+        {
+          "k": 15,
+          "hits": 8,
+          "fp": 7,
+          "precision": 0.5333333333333333,
+          "recall": 0.20512820512820512,
+          "boundary_tie": true
+        },
+        {
+          "k": 30,
+          "hits": 17,
+          "fp": 13,
+          "precision": 0.5666666666666667,
+          "recall": 0.4358974358974359,
+          "boundary_tie": false
+        },
+        {
+          "k": 64,
+          "hits": 25,
+          "fp": 39,
+          "precision": 0.390625,
+          "recall": 0.6410256410256411,
+          "boundary_tie": true
+        }
+      ]
+    },
+    "context": {
+      "average_precision": 0.47753805177358816,
+      "top": [
+        {
+          "k": 15,
+          "hits": 10,
+          "fp": 5,
+          "precision": 0.6666666666666666,
+          "recall": 0.2564102564102564,
+          "boundary_tie": false
+        },
+        {
+          "k": 30,
+          "hits": 14,
+          "fp": 16,
+          "precision": 0.4666666666666667,
+          "recall": 0.358974358974359,
+          "boundary_tie": false
+        },
+        {
+          "k": 64,
+          "hits": 24,
+          "fp": 40,
+          "precision": 0.375,
+          "recall": 0.6153846153846154,
+          "boundary_tie": true
+        }
+      ]
+    }
+  },
+  "notes": [
+    "AP groups equal scores. Top-k ties deterministically broken by numeric original row ID; tied boundary reported.",
+    "Retrospective test split, no independent validation.",
+    "Budgeted ranking is diagnostic; no human time measured."
+  ]
+}
