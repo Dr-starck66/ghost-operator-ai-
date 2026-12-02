@@ -28,7 +28,7 @@ function discourseGraph(text, bindPurpose) {
       if(kind==="purpose"){const purposeActor=act?.groups.actor??/^for (?:this purpose|these purposes|such purposes)\s*,?\s*(we|the controller|our company)\b/i.exec(t)?.[1];candidates=purposeActor?candidates.filter(n=>n.actor===actorNorm(purposeActor)):[];}
       // A local explicit mention in the same sentence can compete; no forward binding.
       const earlier=t.slice(0,m.index);
-      const competing=kind==="data"&&/\b(?:personal (?:data|information)|contact information|email address|phone number|device data|location data|payment details)\b/i.test(earlier);
+      const competing=kind==="data"&&/\b(?:personal (?:data|information)|contact information|email address|phone number|device data|location data|payment details|(?:collect|use|share|process|obtain|receive)\s+(?:your\s+|the\s+)?(?:information|data))\b/i.test(earlier);
       const sameKindRefs=[...t.matchAll(referenceRx)].filter(x=>kindOf(x[0])===kind).length;
       const resolved=candidates.length===1&&!competing&&sameKindRefs===1;
       const rec={reference:node.id,sentence:s.index,kind,span:node.span,antecedent:resolved?candidates[0].id:null,status:resolved?"CANDIDATE_REVIEW":competing?"LOCAL_COMPETITOR":blocked?"BOUNDARY":candidates.length>1?"AMBIGUOUS":"NO_EXPLICIT_ANTECEDENT",candidate_count:candidates.length};
@@ -54,7 +54,7 @@ function discourseGraph(text, bindPurpose) {
         if(qual)end+=qual[0].length;
         const remaining=t.slice(end);
         // Reject ambiguous additional explicit data expressions unless captured as group.
-        if(!/^\s*(?:,|\band\b|\bor\b)/i.test(remaining)){
+        if(!/^\s*(?:,|:|\band\b|\bor\b|\bthat\b|\bwhich\b|\bwe\b|\bincluding\b)/i.test(remaining)&&!/[():]/.test(t)){
           explicitData=add("data",s,act[0].length,end-act[0].length,{explicit:true,actor:owner,group:/\bor\b/i.test(t.slice(act[0].length,end))?"or":/\band\b/i.test(t.slice(act[0].length,end))?"and":"unspecified"});
         }
       }
@@ -64,10 +64,10 @@ function discourseGraph(text, bindPurpose) {
       // Preserve an explicit coordinated goal even when the data antecedent is unknown.
       // This is a purpose mention, not a fully grounded processing event.
       const directPurpose=/^(?:this information|this data|these data|such information|such data)\s+(?:in order to|to)\s+(?<p>[^.!?;]+?)[.!?;]?$/id.exec(rest);
-      if(directPurpose&&!/\b(?:if|unless|when|except|where|subject to)\b/i.test(directPurpose.groups.p)&&!t.includes(';')&&!tableLike&&t.length<=300&&/^(?:analyze|analyse|improve|provide|make|deliver|send|protect|prevent|support|process|comply|verify|maintain|operate|develop)\b/i.test(directPurpose.groups.p)){
+      if(directPurpose&&!/\b(?:if|unless|when|except|where|subject to)\b/i.test(directPurpose.groups.p)&&!/[;()]/.test(t)&&!tableLike&&t.length<=300&&/^(?:analyze|analyse|improve|provide|make|deliver|send|protect|prevent|support|process|comply|verify|maintain|operate|develop)\b/i.test(directPurpose.groups.p)){
         explicitPurpose=add("purpose",s,act[0].length+directPurpose.indices.groups.p[0],directPurpose.groups.p.length,{explicit:true,actor:owner,group:"verbatim_goal"});
       }
-      if((dr?.antecedent||pr?.antecedent)&&!t.includes(';')&&!tableLike){
+      if((dr?.antecedent||pr?.antecedent)&&!/[;()]/.test(t)&&!tableLike){
         const purposeMatch=/\b(?:in order to|to|for)\s+(?<p>[^.!?;]+?)[.!?;]?$/id.exec(rest);
         if(purposeMatch&&!explicitPurpose&&!pr&&!/\b(?:if|unless|when|except|where|subject to|and|or|but)\b/i.test(purposeMatch.groups.p)&&/^(?:provide|make|deliver|send|protect|prevent|improve|support|process|comply|verify|maintain|operate|marketing|advertising|security|analytics)\b/i.test(purposeMatch.groups.p)){
           explicitPurpose=add("purpose",s,act[0].length+purposeMatch.indices.groups.p[0],purposeMatch.groups.p.length,{explicit:true,actor:owner});
