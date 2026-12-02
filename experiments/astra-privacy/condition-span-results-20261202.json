@@ -1,0 +1,200 @@
+{
+  "schema": "ASTRA_CONDITION_SPAN_PILOT_RESULTS_V1",
+  "run": 46775412371,
+  "reference_blob": "ad1bf11d464eddae3434a8ba617cd5edb30142fc",
+  "source_blob": "b67f2cf7f79bd4d081bc56c5a740e34a7fcdb90d",
+  "receipts": [
+    {
+      "id": 3,
+      "side": "b",
+      "line": 2,
+      "source_sha256": "b0ae540d5906aef51600069bc1107d72864fa77a914aaae0be4698958d03d2ff",
+      "finish": "stop",
+      "tokens": 47,
+      "spans": [
+        {
+          "kind": "unless",
+          "start": 7,
+          "length": 58,
+          "unique": true
+        }
+      ],
+      "status": "REVIEW_REQUIRED",
+      "seconds": 14.872932550000002
+    },
+    {
+      "id": 11,
+      "side": "b",
+      "line": 1,
+      "source_sha256": "731a23c5461f22151ed44d54b6033aea1e5749c975d0c276ce0c3ce62a3a68d0",
+      "finish": "stop",
+      "tokens": 59,
+      "spans": [
+        {
+          "kind": "if",
+          "start": 3,
+          "length": 113,
+          "unique": true
+        }
+      ],
+      "status": "REVIEW_REQUIRED",
+      "seconds": 14.47455578799999
+    },
+    {
+      "id": 12,
+      "side": "a",
+      "line": 2,
+      "source_sha256": "72c265a9d6ee00e36e6131812ff58230575bec0b0cb6b38994667ae617a57114",
+      "finish": "stop",
+      "tokens": 69,
+      "spans": [
+        {
+          "kind": "if",
+          "start": 3,
+          "length": 36,
+          "unique": true
+        },
+        {
+          "kind": "unless",
+          "start": 41,
+          "length": 33,
+          "unique": true
+        }
+      ],
+      "status": "REVIEW_REQUIRED",
+      "seconds": 11.366393881999983
+    },
+    {
+      "id": 136,
+      "side": "a",
+      "line": 0,
+      "source_sha256": "d361ac304292e8ff998a665769565aa95e2a9a6e659999404c8a6844a1682dc7",
+      "finish": "stop",
+      "tokens": 79,
+      "spans": [
+        {
+          "kind": "if",
+          "start": 7,
+          "length": 69,
+          "unique": true
+        },
+        {
+          "kind": "unless",
+          "start": 122,
+          "length": 55,
+          "unique": true
+        }
+      ],
+      "status": "REVIEW_REQUIRED",
+      "seconds": 9.946065856000018
+    },
+    {
+      "id": 152,
+      "side": "a",
+      "line": 3,
+      "source_sha256": "96dcd2441ee19437081d31bd8bec1016b0252338051935810707dbd86f6d5ae1",
+      "finish": "stop",
+      "tokens": 85,
+      "spans": [
+        {
+          "kind": "if",
+          "start": 17,
+          "length": 83,
+          "unique": true
+        },
+        {
+          "kind": "unless",
+          "start": 109,
+          "length": 71,
+          "unique": true
+        }
+      ],
+      "status": "REVIEW_REQUIRED",
+      "seconds": 19.646744748000003
+    },
+    {
+      "id": 210,
+      "side": "b",
+      "line": 0,
+      "source_sha256": "548628aa67b3dc2daaae8334e0900a2d19144932720ff80ff516e37fe2e03b35",
+      "finish": "stop",
+      "tokens": 67,
+      "spans": [
+        {
+          "kind": "if",
+          "start": 0,
+          "length": 32,
+          "unique": true
+        },
+        {
+          "kind": "unless",
+          "start": 147,
+          "length": 23,
+          "unique": true
+        }
+      ],
+      "status": "REVIEW_REQUIRED",
+      "seconds": 11.462221646000003
+    }
+  ],
+  "scored": [
+    {
+      "id": 3,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "exact": true
+    },
+    {
+      "id": 11,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "exact": true
+    },
+    {
+      "id": 12,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "exact": false
+    },
+    {
+      "id": 136,
+      "tp": 1,
+      "fp": 1,
+      "fn": 1,
+      "exact": false
+    },
+    {
+      "id": 152,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "exact": false
+    },
+    {
+      "id": 210,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "exact": false
+    }
+  ],
+  "metrics": {
+    "cases": 6,
+    "tp": 6,
+    "fp": 4,
+    "fn": 1,
+    "precision": 0.6,
+    "recall": 0.8571428571428571,
+    "f1": 0.7058823529411765,
+    "exact_cases": 2,
+    "mean_seconds": 13.628152411666667
+  },
+  "limitations": [
+    "Internal exact-span labels frozen before reading model responses, not independent gold labels. Selected explicit condition clauses, not representative of the corpus.",
+    "No full semantic formalization, contradiction detection or reviewer timing measured in this experiment.",
+    "No original policy text redistributed."
+  ]
+}
