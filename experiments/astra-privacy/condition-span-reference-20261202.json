@@ -1,0 +1,84 @@
+{
+  "schema": "ASTRA_CONDITION_SPAN_REFERENCE_V1",
+  "source_blob": "b67f2cf7f79bd4d081bc56c5a740e34a7fcdb90d",
+  "protocol": "Exact case and span match, kind included; manual internal references authored before reading model outputs, no independent annotation. Case 210 cross reference not resolved. Not original PoliCond contradiction labels. No source text redistributed.",
+  "refs": [
+    {
+      "id": 3,
+      "side": "b",
+      "line": 2,
+      "spans": [
+        {
+          "kind": "unless",
+          "start": 7,
+          "length": 58
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "side": "b",
+      "line": 1,
+      "spans": [
+        {
+          "kind": "if",
+          "start": 3,
+          "length": 113
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "side": "a",
+      "line": 2,
+      "spans": [
+        {
+          "kind": "if",
+          "start": 3,
+          "length": 36
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "side": "a",
+      "line": 0,
+      "spans": [
+        {
+          "kind": "if",
+          "start": 3,
+          "length": 73
+        },
+        {
+          "kind": "unless",
+          "start": 122,
+          "length": 55
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "side": "a",
+      "line": 3,
+      "spans": [
+        {
+          "kind": "unless",
+          "start": 109,
+          "length": 71
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "side": "b",
+      "line": 0,
+      "spans": [
+        {
+          "kind": "unless",
+          "start": 147,
+          "length": 23
+        }
+      ]
+    }
+  ]
+}
