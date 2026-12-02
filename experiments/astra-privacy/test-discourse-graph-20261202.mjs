@@ -135,6 +135,16 @@ const fixtures=[
     "We collect personal data. We use this information and this data for security.",
     0,
     0
+  ],
+  [
+    "We share data we collect with partners. Advertisers collect information; we use this data for advertising.",
+    0,
+    0
+  ],
+  [
+    "We collect personal information that you provide to us, including contact details. We use this information to communicate (e.g. email).",
+    0,
+    0
   ]
 ];
 for(const [s,l,e] of fixtures){const r=graph(s);assert.equal(r.edges.length,l);assert.equal(r.events.filter(x=>x.reference_based).length,e);for(const n of r.nodes){assert.ok(n.span.start>=0&&n.span.length>0&&n.span.start+n.span.length<=s.length);}for(const edge of r.edges){assert.ok(r.nodes.find(n=>n.id===edge.from).sentence>r.nodes.find(n=>n.id===edge.to).sentence);}}console.log('PASS '+fixtures.length+' cases');
