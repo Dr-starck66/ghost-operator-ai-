@@ -1,0 +1,769 @@
+{
+  "schema": "ASTRA_PURPOSE_BINDING_FINAL_DIAGNOSTIC_V1",
+  "reference_blob": "572897151a70a49e67fb6722caea30b3a0d05807",
+  "source_blob": "028d7aa4c1ca98100cbd7ffbfeadf297d0b374e1",
+  "coordinated_binder_blob": "9f728e13acda3536e01bcc4756820ee42b3465ba",
+  "historical_local_tests": 73,
+  "first_parser_tests": 22,
+  "coordination_new_tests": 10,
+  "local_coordination_retest": [
+    {
+      "id": 703,
+      "expected": true,
+      "exact": true,
+      "binding": {
+        "actor": {
+          "start": 0,
+          "length": 2
+        },
+        "action": {
+          "start": 7,
+          "length": 3
+        },
+        "object": {
+          "start": 11,
+          "length": 19
+        },
+        "purpose": {
+          "start": 34,
+          "length": 61
+        },
+        "recipient": null,
+        "condition": null,
+        "modality": "permission",
+        "polarity": true
+      },
+      "data_group": {
+        "operator": "single",
+        "members": [
+          {
+            "type": "age",
+            "span": {
+              "start": 11,
+              "length": 19
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 2476,
+      "expected": false,
+      "exact": true,
+      "binding": null,
+      "data_group": null
+    },
+    {
+      "id": 3284,
+      "expected": true,
+      "exact": true,
+      "binding": {
+        "actor": {
+          "start": 0,
+          "length": 2
+        },
+        "action": {
+          "start": 3,
+          "length": 7
+        },
+        "object": {
+          "start": 11,
+          "length": 42
+        },
+        "purpose": {
+          "start": 57,
+          "length": 22
+        },
+        "recipient": null,
+        "condition": null,
+        "modality": "practice",
+        "polarity": true
+      },
+      "data_group": {
+        "operator": "or",
+        "members": [
+          {
+            "type": "email",
+            "span": {
+              "start": 11,
+              "length": 26
+            }
+          },
+          {
+            "type": "phone_number",
+            "span": {
+              "start": 41,
+              "length": 12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 4013,
+      "expected": true,
+      "exact": true,
+      "binding": {
+        "actor": {
+          "start": 0,
+          "length": 2
+        },
+        "action": {
+          "start": 7,
+          "length": 5
+        },
+        "object": {
+          "start": 13,
+          "length": 11
+        },
+        "purpose": {
+          "start": 56,
+          "length": 47
+        },
+        "recipient": {
+          "start": 30,
+          "length": 13
+        },
+        "condition": null,
+        "modality": "permission",
+        "polarity": true
+      },
+      "data_group": {
+        "operator": "single",
+        "members": [
+          {
+            "type": "generic_information",
+            "span": {
+              "start": 13,
+              "length": 11
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 5530,
+      "expected": false,
+      "exact": true,
+      "binding": null,
+      "data_group": null
+    },
+    {
+      "id": 5759,
+      "expected": true,
+      "exact": true,
+      "binding": {
+        "actor": {
+          "start": 0,
+          "length": 2
+        },
+        "action": {
+          "start": 7,
+          "length": 3
+        },
+        "object": {
+          "start": 11,
+          "length": 18
+        },
+        "purpose": {
+          "start": 33,
+          "length": 43
+        },
+        "recipient": null,
+        "condition": {
+          "start": 77,
+          "length": 21
+        },
+        "modality": "permission",
+        "polarity": true
+      },
+      "data_group": {
+        "operator": "single",
+        "members": [
+          {
+            "type": "email",
+            "span": {
+              "start": 11,
+              "length": 18
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 8134,
+      "expected": false,
+      "exact": true,
+      "binding": null,
+      "data_group": null
+    },
+    {
+      "id": 8298,
+      "expected": true,
+      "exact": true,
+      "binding": {
+        "actor": {
+          "start": 0,
+          "length": 2
+        },
+        "action": {
+          "start": 10,
+          "length": 5
+        },
+        "object": {
+          "start": 16,
+          "length": 20
+        },
+        "purpose": {
+          "start": 60,
+          "length": 35
+        },
+        "recipient": {
+          "start": 42,
+          "length": 13
+        },
+        "condition": null,
+        "modality": "practice",
+        "polarity": false
+      },
+      "data_group": {
+        "operator": "single",
+        "members": [
+          {
+            "type": "personal_info",
+            "span": {
+              "start": 16,
+              "length": 20
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "local_summary": {
+    "exact": 8,
+    "positive_exact": 5,
+    "negative_correct": 3
+  },
+  "runs": [
+    {
+      "run": 46791952294,
+      "jobs": [
+        143156335364,
+        143156335787,
+        143156335838,
+        143156335901
+      ],
+      "receipts": [
+        {
+          "id": 703,
+          "line": 0,
+          "length": 96,
+          "source_sha256": "76e378032efedd6628441b094a9663f9d564ff7486b93abb857e3cd0273b34c1",
+          "finish": "stop",
+          "tokens": 10,
+          "binding": null,
+          "status": "MODEL_ABSTENTION",
+          "seconds": 8.013742807
+        },
+        {
+          "id": 2476,
+          "line": 0,
+          "length": 95,
+          "source_sha256": "573fb44c2c64e5971ce7ee018edcb59ff58de55df66bc1a3c2856f71b8ad8209",
+          "finish": "stop",
+          "tokens": 10,
+          "binding": null,
+          "status": "MODEL_ABSTENTION",
+          "seconds": 1.7771340449999968
+        },
+        {
+          "id": 3284,
+          "line": 1,
+          "length": 80,
+          "source_sha256": "10a87643dd1205d868fcd980299d08bfe5ccdbeb6556534d3700bc29b07fb907",
+          "finish": "stop",
+          "tokens": 10,
+          "binding": null,
+          "status": "MODEL_ABSTENTION",
+          "seconds": 13.847124362999999
+        },
+        {
+          "id": 4013,
+          "line": 3,
+          "length": 104,
+          "source_sha256": "bad7870d00d5b85f46d51b85d2d0fd9af6f5038611406f0c706bb43fbeb45138",
+          "finish": "stop",
+          "tokens": 10,
+          "binding": null,
+          "status": "MODEL_ABSTENTION",
+          "seconds": 2.9015707750000104
+        },
+        {
+          "id": 5530,
+          "line": 0,
+          "length": 99,
+          "source_sha256": "c2a1befcf478b09da764c66b7b5db78287154d2b11fefc235b8feccc74e3c1f8",
+          "finish": "stop",
+          "tokens": 10,
+          "binding": null,
+          "status": "MODEL_ABSTENTION",
+          "seconds": 23.673379651999994
+        },
+        {
+          "id": 5759,
+          "line": 3,
+          "length": 99,
+          "source_sha256": "e1182fac3a80f7b6e3c4c3192031dbea1b9d30d30b960a9ae449460f5a62c676",
+          "finish": "stop",
+          "tokens": 10,
+          "binding": null,
+          "status": "MODEL_ABSTENTION",
+          "seconds": 3.970737689999993
+        },
+        {
+          "id": 8134,
+          "line": 1,
+          "length": 153,
+          "source_sha256": "e2231a450578d4c859446bb92e84c48896366b87367cd9eceb51635f4e6708ab",
+          "finish": "stop",
+          "tokens": 10,
+          "binding": null,
+          "status": "MODEL_ABSTENTION",
+          "seconds": 10.704394444999991
+        },
+        {
+          "id": 8298,
+          "line": 0,
+          "length": 96,
+          "source_sha256": "54a4c27dada389730a2c6e1ab81223399b7e4a64196062b4e0a82a6b70ba2e56",
+          "finish": "stop",
+          "tokens": 10,
+          "binding": null,
+          "status": "MODEL_ABSTENTION",
+          "seconds": 2.8871528720000015
+        }
+      ],
+      "scoring": [
+        {
+          "id": 703,
+          "expected": true,
+          "claimed": false,
+          "semantic_exact": false,
+          "strict_exact": false,
+          "wrong_fields": [],
+          "empty_slots": null
+        },
+        {
+          "id": 2476,
+          "expected": false,
+          "claimed": false,
+          "semantic_exact": true,
+          "strict_exact": true,
+          "wrong_fields": [],
+          "empty_slots": null
+        },
+        {
+          "id": 3284,
+          "expected": true,
+          "claimed": false,
+          "semantic_exact": false,
+          "strict_exact": false,
+          "wrong_fields": [],
+          "empty_slots": null
+        },
+        {
+          "id": 4013,
+          "expected": true,
+          "claimed": false,
+          "semantic_exact": false,
+          "strict_exact": false,
+          "wrong_fields": [],
+          "empty_slots": null
+        },
+        {
+          "id": 5530,
+          "expected": false,
+          "claimed": false,
+          "semantic_exact": true,
+          "strict_exact": true,
+          "wrong_fields": [],
+          "empty_slots": null
+        },
+        {
+          "id": 5759,
+          "expected": true,
+          "claimed": false,
+          "semantic_exact": false,
+          "strict_exact": false,
+          "wrong_fields": [],
+          "empty_slots": null
+        },
+        {
+          "id": 8134,
+          "expected": false,
+          "claimed": false,
+          "semantic_exact": true,
+          "strict_exact": true,
+          "wrong_fields": [],
+          "empty_slots": null
+        },
+        {
+          "id": 8298,
+          "expected": true,
+          "claimed": false,
+          "semantic_exact": false,
+          "strict_exact": false,
+          "wrong_fields": [],
+          "empty_slots": null
+        }
+      ],
+      "metrics": {
+        "cases": 8,
+        "positive_count": 5,
+        "positive_detected": 0,
+        "positive_exact": 0,
+        "false_positive": 0,
+        "negative_semantic_correct": 3,
+        "negative_strict_correct": 3,
+        "semantic_exact_total": 3,
+        "strict_exact_total": 3,
+        "mean_seconds": 8.471904581124999
+      }
+    },
+    {
+      "run": 46792203904,
+      "jobs": [
+        143157182199,
+        143157182479,
+        143157182527,
+        143157182670
+      ],
+      "receipts": [
+        {
+          "id": 703,
+          "line": 0,
+          "length": 96,
+          "source_sha256": "76e378032efedd6628441b094a9663f9d564ff7486b93abb857e3cd0273b34c1",
+          "finish": "stop",
+          "tokens": 91,
+          "raw_decision": "present",
+          "binding": {
+            "actor": {
+              "start": 0,
+              "length": 2
+            },
+            "action": {
+              "start": 7,
+              "length": 3
+            },
+            "object": {
+              "start": 11,
+              "length": 19
+            },
+            "purpose": {
+              "start": 34,
+              "length": 61
+            },
+            "recipient": null,
+            "condition": null,
+            "modality": "permission",
+            "polarity": true
+          },
+          "status": "CANDIDATE_REVIEW",
+          "seconds": 42.44676696500001
+        },
+        {
+          "id": 2476,
+          "line": 0,
+          "length": 95,
+          "source_sha256": "573fb44c2c64e5971ce7ee018edcb59ff58de55df66bc1a3c2856f71b8ad8209",
+          "finish": "stop",
+          "tokens": 78,
+          "raw_decision": "absent",
+          "binding": null,
+          "status": "MODEL_ABSENT",
+          "empty_slots": false,
+          "seconds": 19.735051693999992
+        },
+        {
+          "id": 3284,
+          "line": 1,
+          "length": 80,
+          "source_sha256": "10a87643dd1205d868fcd980299d08bfe5ccdbeb6556534d3700bc29b07fb907",
+          "finish": "stop",
+          "tokens": 84,
+          "raw_decision": "present",
+          "binding": {
+            "actor": {
+              "start": 0,
+              "length": 2
+            },
+            "action": {
+              "start": 3,
+              "length": 7
+            },
+            "object": {
+              "start": 11,
+              "length": 42
+            },
+            "purpose": {
+              "start": 57,
+              "length": 22
+            },
+            "recipient": null,
+            "condition": null,
+            "modality": "permission",
+            "polarity": true
+          },
+          "status": "CANDIDATE_REVIEW",
+          "seconds": 23.943377656000003
+        },
+        {
+          "id": 4013,
+          "line": 3,
+          "length": 104,
+          "source_sha256": "bad7870d00d5b85f46d51b85d2d0fd9af6f5038611406f0c706bb43fbeb45138",
+          "finish": "stop",
+          "tokens": 84,
+          "raw_decision": "present",
+          "binding": {
+            "actor": {
+              "start": 0,
+              "length": 2
+            },
+            "action": {
+              "start": 7,
+              "length": 5
+            },
+            "object": {
+              "start": 13,
+              "length": 11
+            },
+            "purpose": {
+              "start": 56,
+              "length": 47
+            },
+            "recipient": null,
+            "condition": null,
+            "modality": "permission",
+            "polarity": true
+          },
+          "status": "CANDIDATE_REVIEW",
+          "seconds": 13.063232637999988
+        },
+        {
+          "id": 5530,
+          "line": 0,
+          "length": 99,
+          "source_sha256": "c2a1befcf478b09da764c66b7b5db78287154d2b11fefc235b8feccc74e3c1f8",
+          "finish": "stop",
+          "tokens": 89,
+          "raw_decision": "present",
+          "binding": {
+            "actor": {
+              "start": 0,
+              "length": 2
+            },
+            "action": {
+              "start": 3,
+              "length": 7
+            },
+            "object": {
+              "start": 11,
+              "length": 34
+            },
+            "purpose": {
+              "start": 46,
+              "length": 52
+            },
+            "recipient": null,
+            "condition": null,
+            "modality": "permission",
+            "polarity": true
+          },
+          "status": "CANDIDATE_REVIEW",
+          "seconds": 40.11306045699999
+        },
+        {
+          "id": 5759,
+          "line": 3,
+          "length": 99,
+          "source_sha256": "e1182fac3a80f7b6e3c4c3192031dbea1b9d30d30b960a9ae449460f5a62c676",
+          "finish": "stop",
+          "tokens": 84,
+          "raw_decision": "present",
+          "binding": {
+            "actor": {
+              "start": 0,
+              "length": 2
+            },
+            "action": {
+              "start": 7,
+              "length": 3
+            },
+            "object": {
+              "start": 11,
+              "length": 18
+            },
+            "purpose": {
+              "start": 33,
+              "length": 43
+            },
+            "recipient": null,
+            "condition": null,
+            "modality": "permission",
+            "polarity": true
+          },
+          "status": "CANDIDATE_REVIEW",
+          "seconds": 20.579733754000017
+        },
+        {
+          "id": 8134,
+          "line": 1,
+          "length": 153,
+          "source_sha256": "e2231a450578d4c859446bb92e84c48896366b87367cd9eceb51635f4e6708ab",
+          "finish": "stop",
+          "tokens": 95,
+          "raw_decision": "present",
+          "binding": {
+            "actor": {
+              "start": 0,
+              "length": 2
+            },
+            "action": {
+              "start": 7,
+              "length": 7
+            },
+            "object": {
+              "start": 15,
+              "length": 101
+            },
+            "purpose": {
+              "start": 119,
+              "length": 31
+            },
+            "recipient": null,
+            "condition": null,
+            "modality": "permission",
+            "polarity": true
+          },
+          "status": "CANDIDATE_REVIEW",
+          "seconds": 42.140256824
+        },
+        {
+          "id": 8298,
+          "line": 0,
+          "length": 96,
+          "source_sha256": "54a4c27dada389730a2c6e1ab81223399b7e4a64196062b4e0a82a6b70ba2e56",
+          "finish": "stop",
+          "tokens": 92,
+          "raw_decision": "absent",
+          "binding": null,
+          "status": "MODEL_ABSENT",
+          "empty_slots": false,
+          "seconds": 27.291664251000014
+        }
+      ],
+      "scoring": [
+        {
+          "id": 703,
+          "expected": true,
+          "claimed": true,
+          "semantic_exact": true,
+          "strict_exact": true,
+          "wrong_fields": [],
+          "empty_slots": null
+        },
+        {
+          "id": 2476,
+          "expected": false,
+          "claimed": false,
+          "semantic_exact": true,
+          "strict_exact": false,
+          "wrong_fields": [],
+          "empty_slots": false
+        },
+        {
+          "id": 3284,
+          "expected": true,
+          "claimed": true,
+          "semantic_exact": false,
+          "strict_exact": false,
+          "wrong_fields": [
+            "modality"
+          ],
+          "empty_slots": null
+        },
+        {
+          "id": 4013,
+          "expected": true,
+          "claimed": true,
+          "semantic_exact": false,
+          "strict_exact": false,
+          "wrong_fields": [
+            "recipient"
+          ],
+          "empty_slots": null
+        },
+        {
+          "id": 5530,
+          "expected": false,
+          "claimed": true,
+          "semantic_exact": false,
+          "strict_exact": false,
+          "wrong_fields": [],
+          "empty_slots": null
+        },
+        {
+          "id": 5759,
+          "expected": true,
+          "claimed": true,
+          "semantic_exact": false,
+          "strict_exact": false,
+          "wrong_fields": [
+            "condition"
+          ],
+          "empty_slots": null
+        },
+        {
+          "id": 8134,
+          "expected": false,
+          "claimed": true,
+          "semantic_exact": false,
+          "strict_exact": false,
+          "wrong_fields": [],
+          "empty_slots": null
+        },
+        {
+          "id": 8298,
+          "expected": true,
+          "claimed": false,
+          "semantic_exact": false,
+          "strict_exact": false,
+          "wrong_fields": [],
+          "empty_slots": false
+        }
+      ],
+      "metrics": {
+        "cases": 8,
+        "positive_count": 5,
+        "positive_detected": 4,
+        "positive_exact": 1,
+        "false_positive": 2,
+        "negative_semantic_correct": 1,
+        "negative_strict_correct": 0,
+        "semantic_exact_total": 2,
+        "strict_exact_total": 1,
+        "mean_seconds": 28.664143029875003
+      }
+    }
+  ],
+  "limitations": [
+    "Eight intentionally selected diagnostic sentences from previously studied corpus; internal annotations, not independent gold.",
+    "Coordination parser revised after inspecting the missing example. Its retest is not generalization evidence.",
+    "First run null conflates absent and abstention; second run absent with nonempty fields fails strict protocol even if its binary decision is right.",
+    "Do not infer individual collection from data alternatives. No human audit time or end-to-end contradiction advantage demonstrated.",
+    "No source text redistributed; offsets and hash receipts only."
+  ]
+}
