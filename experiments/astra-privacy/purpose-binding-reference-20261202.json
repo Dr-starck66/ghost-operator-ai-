@@ -1,0 +1,171 @@
+{
+  "schema": "ASTRA_PURPOSE_RELATION_REFERENCE_V1",
+  "context_blob": "028d7aa4c1ca98100cbd7ffbfeadf297d0b374e1",
+  "source_commit": "3c4d09f085fad1fd075e2100e092ca5c6f5f0343",
+  "selection": "Eight diagnostic sentences selected before new Mistral inference. Five positive bindings and three negative controls. Previously inspected corpus, manual internal labels; not independent.",
+  "rules": "Exact source spans and modality/polarity; null for absent explicit controller-purpose binding; user-purpose nested in when clause is not a controller-purpose. No source text redistributed.",
+  "refs": [
+    {
+      "id": 703,
+      "line": 0,
+      "length": 96,
+      "binding": {
+        "actor": {
+          "start": 0,
+          "length": 2
+        },
+        "action": {
+          "start": 7,
+          "length": 3
+        },
+        "object": {
+          "start": 11,
+          "length": 19
+        },
+        "purpose": {
+          "start": 34,
+          "length": 61
+        },
+        "recipient": null,
+        "condition": null,
+        "modality": "permission",
+        "polarity": true
+      }
+    },
+    {
+      "id": 2476,
+      "line": 0,
+      "length": 95,
+      "binding": null
+    },
+    {
+      "id": 3284,
+      "line": 1,
+      "length": 80,
+      "binding": {
+        "actor": {
+          "start": 0,
+          "length": 2
+        },
+        "action": {
+          "start": 3,
+          "length": 7
+        },
+        "object": {
+          "start": 11,
+          "length": 42
+        },
+        "purpose": {
+          "start": 57,
+          "length": 22
+        },
+        "recipient": null,
+        "condition": null,
+        "modality": "practice",
+        "polarity": true
+      }
+    },
+    {
+      "id": 4013,
+      "line": 3,
+      "length": 104,
+      "binding": {
+        "actor": {
+          "start": 0,
+          "length": 2
+        },
+        "action": {
+          "start": 7,
+          "length": 5
+        },
+        "object": {
+          "start": 13,
+          "length": 11
+        },
+        "purpose": {
+          "start": 56,
+          "length": 47
+        },
+        "recipient": {
+          "start": 30,
+          "length": 13
+        },
+        "condition": null,
+        "modality": "permission",
+        "polarity": true
+      }
+    },
+    {
+      "id": 5530,
+      "line": 0,
+      "length": 99,
+      "binding": null
+    },
+    {
+      "id": 5759,
+      "line": 3,
+      "length": 99,
+      "binding": {
+        "actor": {
+          "start": 0,
+          "length": 2
+        },
+        "action": {
+          "start": 7,
+          "length": 3
+        },
+        "object": {
+          "start": 11,
+          "length": 18
+        },
+        "purpose": {
+          "start": 33,
+          "length": 43
+        },
+        "recipient": null,
+        "condition": {
+          "start": 77,
+          "length": 21
+        },
+        "modality": "permission",
+        "polarity": true
+      }
+    },
+    {
+      "id": 8134,
+      "line": 1,
+      "length": 153,
+      "binding": null
+    },
+    {
+      "id": 8298,
+      "line": 0,
+      "length": 96,
+      "binding": {
+        "actor": {
+          "start": 0,
+          "length": 2
+        },
+        "action": {
+          "start": 10,
+          "length": 5
+        },
+        "object": {
+          "start": 16,
+          "length": 20
+        },
+        "purpose": {
+          "start": 60,
+          "length": 35
+        },
+        "recipient": {
+          "start": 42,
+          "length": 13
+        },
+        "condition": null,
+        "modality": "practice",
+        "polarity": false
+      }
+    }
+  ]
+}
