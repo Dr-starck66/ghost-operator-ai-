@@ -1,0 +1,1 @@
+{"buildCommand":"npm test","outputDirectory":"public","functions":{"api/qwen.mjs":{"maxDuration":10}}}
