@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-05",
+  "site_id": "8d03d01c-b72b-4b87-926a-7d2db494e7da",
+  "site_name": "astra-ghost-qwen-pilot",
+  "netlify_plan": "Free",
+  "scope_tests": {
+    "standard_all_production": "PASS",
+    "secret_all_production": "HTTP 422",
+    "secret_functions_production": "HTTP 403"
+  },
+  "environment": {
+    "keys": [
+      "ASTRA_PILOT_MODE",
+      "GHOST_PILOT_DATABASE_URL",
+      "GHOST_PILOT_TOKEN"
+    ],
+    "context": "production",
+    "storage": "standard encrypted-at-rest; not write-only; all scopes",
+    "verified_metadata": true
+  },
+  "neon": {
+    "role": "ghost_pilot_netlify",
+    "queue_read": true,
+    "queue_update": true,
+    "queue_delete": false,
+    "queue_insert": false,
+    "receipts_access": false,
+    "editorial_access": false,
+    "role_query_rows": [
+      {
+        "status": "done",
+        "count": 1
+      },
+      {
+        "status": "failed",
+        "count": 1
+      }
+    ]
+  },
+  "deployment": "UNVERIFIED; no deploys observed before configuration; connector has no deploy-upload operation",
+  "cost": "no paid changes",
+  "sso": "retained",
+  "credentials_in_receipt": false
+}
