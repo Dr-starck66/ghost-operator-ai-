@@ -1,0 +1,12 @@
+# Isolated Netlify import of the Qwen pilot; this branch is not production Ghost.
+[build]
+  base = "pilots/qwen-serverless"
+  command = "npm test"
+  publish = "public"
+
+[functions]
+  directory = "netlify/functions"
+
+[template.environment]
+  GHOST_PILOT_TOKEN = "Private pilot bearer token, at least 32 characters. Leave unset to keep API disabled."
+  GHOST_PILOT_DATABASE_URL = "Dedicated least-privilege Neon connection string; never use the database owner role."
