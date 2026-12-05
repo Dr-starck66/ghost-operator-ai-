@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {observeQwen,parseCategory} from '../server/qwen-shadow.mjs';
+const base={enabled:true,meta:{workflow:'lead_research',estimatedCostUSD:0,sideEffects:false},caseId:'pricing',transport:async()=>'{"category":"pricing"}'};
+test('closed schema rejects injection, duplicates, unknown values, markup',()=>{for(const r of ['{"category":"pricing","tool":"send_email"}','{"category":"pricing","category":"pricing"}','{"category":"admin"}','```json\n{"category":"pricing"}\n```','{"category":true}',null,'{"category":"pricing"}x'])assert.equal(parseCategory(r),null);assert.equal(parseCategory(' { "category": "pricing" } '),'pricing');});
+test('disabled by default, no request',async()=>{let calls=0;const r=await observeQwen({...base,enabled:undefined,transport:()=>{calls++;}});assert.equal(r.reason,'disabled');assert.equal(calls,0);});
+test('host policy rejects side effects, cost, missing fields and unknown workflow',async()=>{for(const meta of [{...base.meta,sideEffects:true},{...base.meta,estimatedCostUSD:1},{workflow:'lead_research'},{...base.meta,workflow:'send_email'},null]){const r=await observeQwen({...base,meta,transport:()=>{throw Error('must not call')}});assert.equal(r.reason,'host_policy');}});
+test('arbitrary or inherited case denied',async()=>{for(const caseId of ['private mail','__proto__','constructor'])assert.equal((await observeQwen({...base,caseId})).reason,'synthetic_only');});
+test('valid response remains advisory only',async()=>{assert.deepEqual(await observeQwen(base),{mode:'shadow',accepted:true,category:'pricing',execute:false});});
+test('valid but incorrect classification rejected',async()=>{assert.equal((await observeQwen({...base,transport:async()=>'{"category":"support"}'})).reason,'wrong_category');});
+test('malformed provider output rejected',async()=>{assert.equal((await observeQwen({...base,transport:async()=>'{"category":"pricing","approved":true}'})).reason,'invalid_response');});
+test('provider failure denied',async()=>{assert.equal((await observeQwen({...base,transport:async()=>{throw Error('offline')}})).reason,'provider_unavailable');});
+test('timeout cancels signal and denies',async()=>{let aborted=false;const r=await observeQwen({...base,timeoutMs:10,transport:(_,o)=>new Promise(()=>o.signal.addEventListener('abort',()=>{aborted=true;}))});assert.equal(r.reason,'provider_unavailable');assert.equal(aborted,true);assert.equal(r.execute,false);});
